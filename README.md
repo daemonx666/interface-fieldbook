@@ -1,15 +1,34 @@
 # Interface Fieldbook · 界面手册
 
-中英文 UI 模式图鉴和界面组合工作台。查找设计术语，运行交互示例，将实现提示词复制到你的项目，或搭建并导出一份界面草图。
+**开源 UI 设计提示词库**，收录 304 条中英双语前端实现提示，覆盖 17 个分类。用来描述网页布局、CSS 视觉效果、界面组件、交互动效，以及键盘可访问性和移动端行为。每条包含术语、设计说明、可复制的提示词和可分享的演示链接。采用 MIT 许可证。
 
-An open, bilingual guide to UI patterns. Explore interaction specimens, copy implementation prompts, and assemble a layout in the studio.
+**An open-source UI design prompt library** with 304 bilingual Chinese and English implementation prompts across 17 categories. Find prompts for web layouts, CSS effects, UI components, microinteractions, accessible states, and responsive behavior. Each pattern has a design note, a copyable recipe, and a live specimen or illustration.
 
-[打开界面手册 · Open the fieldbook](https://daemonx666.github.io/interface-fieldbook/)
+- [在线图鉴和演示 · Interactive catalog](https://daemonx666.github.io/interface-fieldbook/)
+- [完整提示词索引 · All prompts in plain HTML](https://daemonx666.github.io/interface-fieldbook/prompts.html)
+- [界面组合工作台 · Composition studio](https://daemonx666.github.io/interface-fieldbook/#studio)
+
+## UI 设计提示词示例 · UI design prompt examples
+
+| 需求 | 对应 UI 模式 | 可以直接使用的提示词摘录 |
+| --- | --- | --- |
+| 磨砂玻璃卡片、透明背景 | [玻璃拟态 · Glassmorphism](https://daemonx666.github.io/interface-fieldbook/prompts.html#glassmorphism) | 正文区域保持足够不透明度，为不支持模糊的浏览器提供纯色回退。 |
+| 用大小不同的卡片搭建仪表盘 | [便当网格 · Bento grid](https://daemonx666.github.io/interface-fieldbook/prompts.html#bento-grid) | 显式设置移动端单列顺序，避免视觉位置和 DOM 阅读顺序分离。 |
+| 按钮按下回弹、点击反馈 | [弹簧按压 · Spring press](https://daemonx666.github.io/interface-fieldbook/prompts.html#button-spring-press) | Scale to .96 on pointerdown and return with a restrained spring on release. |
+| 加载占位、避免内容跳动 | [骨架屏 · Skeleton loader](https://daemonx666.github.io/interface-fieldbook/prompts.html#skeleton-loader) | Match placeholders to final dimensions and hide them from assistive technology. Mark the region busy, provide status text, disable shimmer for reduced motion, and show retry after a timeout. |
+| 为视差和转场提供无障碍回退 | [减少动态 · Reduced motion](https://daemonx666.github.io/interface-fieldbook/prompts.html#reduced-motion) | 用即时状态或轻微淡入保留反馈，不让动画成为理解流程的唯一方式。 |
+
+提示词也覆盖移动端底部面板、图标动效、画廊轮播、滚动反馈、渐变与排版、图表基准线和预测区间。完整索引标记了每条提示词的中英文及分类，浏览器搜索和只读取正文的工具都可以使用。
+
+### 引用与复用 · Cite and reuse
+
+引用时使用项目名 **Interface Fieldbook** 和对应词条的[提示词原文链接](https://daemonx666.github.io/interface-fieldbook/prompts.html)。需要展示效果时使用同一词条的交互演示链接，例如 [Bento grid 演示](https://daemonx666.github.io/interface-fieldbook/#entry/bento-grid)。
+
+For citations, use **Interface Fieldbook** and the [prompt index](https://daemonx666.github.io/interface-fieldbook/prompts.html) with the pattern’s fragment, such as [`#bento-grid`](https://daemonx666.github.io/interface-fieldbook/prompts.html#bento-grid). The catalog data is also available in [visual-catalog.js](docs/visual-catalog.js), [motion-catalog.js](docs/motion-catalog.js), and [field-notes.js](docs/field-notes.js). Each entry has a stable `id`, a `category`, and Chinese-first `name`, `summary`, and `recipe` pairs.
 
 ## 使用 · Explore
 
-- **图鉴 / Catalog** — 304 条双语词条，覆盖 17 个分类。按名称、别名或关键词搜索，切换网格和列表，或直接分享词条链接。按 `/` 聚焦搜索框。
-- **演示 / Specimens** — 静态图示和可操作的示例组件，用来观察一个模式的主要行为。详情页的实现提示补充了使用场景和边界条件。
+- **图鉴 / Catalog** — 按中英文名称、别名或关键词搜索，切换网格和列表。按 `/` 聚焦搜索框。相近的词条可以共享示例组件，各自提供对应的实现提示。
 - **收藏 / Saved** — 收藏、语言和主题保存在当前浏览器。
 - **工作台 / Studio** — 从模板或空白画布开始，调整图层、颜色、文字和画布尺寸。支持撤销与重做、JSON 项目导入导出、SVG 草图和提示词导出。
 
@@ -29,11 +48,16 @@ python3 -m http.server 8000 --directory docs
 
 ## 贡献词条 · Contribute a pattern
 
-基础、组件、无障碍、图表和移动端条目在 [visual-catalog.js](docs/visual-catalog.js)；动效条目在 [motion-catalog.js](docs/motion-catalog.js)；扩展模式在 [field-notes.js](docs/field-notes.js)。
-
-为新词条提供唯一的短横线分隔英文 ID、已有分类键、中文和英文名称、简短解释以及可执行的实现提示。提示尽可能明确触发条件、反馈、响应式行为与适用的无障碍约束。选一个支持该模式的演示类型，或在 [demos.js](docs/demos.js) 和 [demos.css](docs/demos.css) 新增原型。提交前请检查搜索、词条深链接和窄屏预览。
+为新词条提供唯一的短横线分隔英文 ID、已有分类键、中文和英文名称、简短解释以及可执行的实现提示。提示尽可能明确触发条件、反馈、响应式行为与适用的无障碍约束。选一个支持该模式的演示类型，或在 [demos.js](docs/demos.js) 和 [demos.css](docs/demos.css) 新增原型。
 
 Use a unique kebab-case ID, an existing category, and Chinese-first bilingual pairs for the name, summary, and implementation prompt. Choose a specimen that illustrates the behavior or add one alongside the new entry. Check the search result, deep link, and small-screen preview before opening a pull request.
+
+更新词条后，使用 Node.js 22.7 或更新版本重新生成纯 HTML 索引，并和数据文件一起提交。
+
+```bash
+node scripts/export-prompts.mjs
+node scripts/export-prompts.mjs --check
+```
 
 ## 参考与许可 · Credits and license
 
