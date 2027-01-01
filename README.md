@@ -2,9 +2,9 @@
 
 **界面手册（Interface Fieldbook）是开源中英双语 UI 设计提示词库。** 当你看见一个效果却说不出名字，或需要把「让加载状态更清楚」变成具体需求时，可以在这里查找模式、试用演示，并复制包含交互状态、响应式或无障碍要求的实现提示。
 
-图鉴目前有 **304 条词条、17 个分类、9 个可调演示和 6 套场景方案**。设计师可以用它快速比较不同模式，开发者可以借助示例验证实现细节，也可以让 AI 编程助手检索词条并走查现有页面。
+图鉴目前有 **304 条词条、17 个分类、19 个可调演示和 6 套场景方案**。设计师可以用它快速比较不同模式，开发者可以借助示例验证实现细节，也可以让 AI 编程助手检索词条并走查现有页面。
 
-**Interface Fieldbook is an open-source UI design prompt library** with 304 Chinese and English prompts across 17 categories, nine adjustable demos, and six scenario recipes. Identify a UI pattern, try its behavior, and adapt the implementation guidance to your own project. The optional Agent Skill also supports evidence-based UI reviews.
+**Interface Fieldbook is an open-source UI design prompt library** with 304 Chinese and English prompts across 17 categories, nineteen adjustable demos, and six scenario recipes. Identify a UI pattern, try its behavior, and adapt the implementation guidance to your own project. The optional Agent Skill also supports evidence-based UI reviews.
 
 - [在线图鉴和演示 · Interactive catalog](https://daemonx666.github.io/interface-fieldbook/)
 - [完整提示词索引 · All prompts in plain HTML](https://daemonx666.github.io/interface-fieldbook/prompts.html)
@@ -16,7 +16,7 @@
 
 | 你要完成的事 | 从这里开始 |
 | --- | --- |
-| 找到效果名称和实现提示 | 在图鉴用中英文名称、别名或关键词搜索。按 `/` 聚焦搜索框。需要引用时，完整索引提供无需运行 JavaScript 的提示词原文和词条链接。 |
+| 找到效果名称和实现提示 | 在图鉴用中英文名称、平时的叫法或一句描述搜索，例如「加载时的灰色占位」。按 `/` 聚焦搜索框。需要引用时，完整索引提供无需运行 JavaScript 的提示词原文和词条链接。 |
 | 试试参数变化会带来什么效果 | 打开支持参数调整的演示。可以改变玻璃卡片的模糊度、便当网格的间距或按钮的回弹时长，再复制与预览一致的独立 HTML。 |
 | 把多个模式组合成一条完整流程 | 在场景方案里选移动运营看板、管理后台、SaaS 落地页、电商结算、账户设置或知识搜索。每个方案含任务流程、加载、空状态、失败恢复与验收条件，可复制完整简报。 |
 | 搭建并保存界面草图 | 将参考模式加入工作台，调整图层、颜色、文字和画布尺寸。支持撤销、重做、JSON 导入导出，以及 SVG 草图和提示词导出。 |
@@ -107,15 +107,18 @@ python3 -m http.server 8000 --directory docs
 
 ## 贡献词条 · Contribute a pattern
 
-为新词条提供唯一的短横线分隔英文 ID、已有分类键、中文和英文名称、简短解释以及可执行的实现提示。提示尽可能明确触发条件、反馈、响应式行为与适用的无障碍约束。选一个支持该模式的演示类型，或在 [demos.js](docs/demos.js) 和 [demos.css](docs/demos.css) 新增原型。
+为新词条提供唯一的短横线分隔英文 ID、已有分类键、中文和英文名称、简短解释以及可执行的实现提示。提示尽可能明确触发条件、反馈、响应式行为与适用的无障碍约束。选一个支持该模式的演示类型，或在 [demos.js](docs/demos.js) 和 [demos.css](docs/demos.css) 新增原型，图表画在 [chart-specimens.js](docs/chart-specimens.js)。
 
-Use a unique kebab-case ID, an existing category, and Chinese-first bilingual pairs for the name, summary, and implementation prompt. Choose a specimen that illustrates the behavior or add one alongside the new entry. Check the search result, deep link, and small-screen preview before opening a pull request.
+在 [aliases.js](docs/aliases.js) 写上大家平时怎么叫它，中英文都要有，名称里已有的词不必重复。网站和 Skill 共用这份别名。
 
-更新词条后，使用 Node.js 22.7 或更新版本重新生成纯 HTML 索引和 Skill 的离线数据，和源数据一起提交。
+Use a unique kebab-case ID, an existing category, and Chinese-first bilingual pairs for the name, summary, and implementation prompt. Choose a specimen that illustrates the behavior or add one alongside the new entry. List what people call the pattern in both languages in [aliases.js](docs/aliases.js), which the site and the Skill share. Check the search result, deep link, and small-screen preview before opening a pull request.
+
+更新词条或别名后，使用 Node.js 22.7 或更新版本重新生成纯 HTML 索引和 Skill 的离线数据，和源数据一起提交。最后一条命令用 [search-cases.json](scripts/search-cases.json) 里的日常说法测试检索，并确认网站和 Skill 的结果一致，需要 Python 3。
 
 ```bash
 node scripts/export-prompts.mjs
 node scripts/export-prompts.mjs --check
+node scripts/check-search.mjs
 ```
 
 ## 参考与许可 · Credits and license

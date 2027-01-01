@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "interface-fieldbook",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Find bilingual UI design patterns, adapt implementation prompts, and review page behavior with Interface Fieldbook.",
   "author": {
     "name": "daemonx666",
