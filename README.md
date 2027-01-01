@@ -46,7 +46,7 @@ The skill finds patterns and adapts their recipes to your project's frontend con
 gh skill install daemonx666/interface-fieldbook interface-fieldbook --agent codex --scope project
 ```
 
-也可以使用 [skills CLI](https://skills.sh/docs) 安装到当前项目。
+也可以从 [skills.sh 的公开条目](https://www.skills.sh/daemonx666/interface-fieldbook/interface-fieldbook) 安装到当前项目。
 
 ```bash
 npx skills add daemonx666/interface-fieldbook --skill interface-fieldbook --agent codex
