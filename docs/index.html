@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="界面手册 Interface Fieldbook。可交互的开源 UI 设计、动效与提示词百科。">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>界面手册 · Interface Fieldbook</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./demos.css">
+  <link rel="stylesheet" href="./studio.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#library">跳至图鉴</a>
+  <header class="site-header">
+    <div class="wrapper topbar">
+      <a class="brand" href="#library" aria-label="Interface Fieldbook 界面手册">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Interface <strong>Fieldbook</strong></span>
+      </a>
+      <nav id="top-nav" class="top-nav" aria-label="主导航">
+        <a href="#library" data-route="library">图鉴</a>
+        <a href="#saved" data-route="saved">收藏</a>
+        <a href="#studio" data-route="studio">工作台</a>
+      </nav>
+      <div class="utilities">
+        <button class="utility" id="language" type="button" aria-label="Switch to English">EN</button>
+        <button class="utility icon-button" id="theme" type="button" aria-label="切换主题"></button>
+        <a class="utility icon-button" id="github" href="https://github.com/daemonx666/interface-fieldbook" aria-label="GitHub"></a>
+      </div>
+    </div>
+  </header>
+  <main id="library" class="wrapper">
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">界面手册<span>.</span></h1>
+        <p id="hero-summary">从设计术语到可上手的交互。试一试效果，复制提示词，或把灵感组合成下一张界面。</p>
+        <form class="search" id="search" role="search">
+          <span id="search-icon" aria-hidden="true"></span>
+          <input id="query" type="search" aria-label="搜索图鉴" placeholder="搜索玻璃拟态、弹性动效、Bento Grid…">
+          <kbd aria-hidden="true">/</kbd>
+        </form>
+      </div>
+      <a id="feature-link" class="hero-art" href="#entry/bento-grid" aria-label="查看便当盒布局">
+        <div class="hero-art-top"><span id="feature-title">便当盒布局</span><span aria-hidden="true">↗</span></div>
+        <div class="hero-diagram" aria-hidden="true">
+          <div class="specimen">
+            <div class="specimen-large"><div class="specimen-flower"><i></i><i></i><i></i><i></i></div></div>
+            <div class="specimen-bars"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="specimen-lines"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <span class="hero-art-bottom">Bento Grid</span>
+      </a>
+    </section>
+    <div class="browse">
+      <aside class="taxonomy">
+        <h2 id="filter-title">分类</h2>
+        <nav id="filters" aria-label="效果分类"></nav>
+      </aside>
+      <section class="results" aria-labelledby="results-title">
+        <div class="results-bar">
+          <div><h2 id="results-title">全部条目</h2><p id="result-count" aria-live="polite"></p></div>
+          <div class="view-tools">
+            <label id="sort-label" for="sort" class="sr-only">排序</label>
+            <select id="sort"><option value="featured">推荐顺序</option><option value="name">按名称</option></select>
+            <div id="view" class="view-toggle"></div>
+          </div>
+        </div>
+        <div id="gallery" class="gallery" aria-busy="true"></div>
+        <button type="button" class="load-more" id="more" hidden></button>
+      </section>
+    </div>
+  </main>
+  <main id="studio" class="wrapper studio-root" hidden></main>
+  <footer class="site-footer">
+    <div class="wrapper footer-inner">
+      <span>Interface Fieldbook <span aria-hidden="true">/</span> MIT</span>
+      <a href="https://github.com/daemonx666/interface-fieldbook" id="contribute">参与贡献 ↗</a>
+    </div>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <p role="status" id="message" class="message" hidden></p>
+  <noscript>界面手册需要 JavaScript 来展示演示与搜索。 Interface Fieldbook requires JavaScript.</noscript>
+</body>
+</html>
