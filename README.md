@@ -6,6 +6,7 @@
 
 - [在线图鉴和演示 · Interactive catalog](https://daemonx666.github.io/interface-fieldbook/)
 - [完整提示词索引 · All prompts in plain HTML](https://daemonx666.github.io/interface-fieldbook/prompts.html)
+- [场景方案 · UI recipes](https://daemonx666.github.io/interface-fieldbook/#recipes)
 - [界面组合工作台 · Composition studio](https://daemonx666.github.io/interface-fieldbook/#studio)
 - [Agent Skill · 给 AI 编程助手的模式检索工具](skills/interface-fieldbook/SKILL.md)
 
@@ -30,6 +31,8 @@ For citations, use **Interface Fieldbook** and the [prompt index](https://daemon
 ## 使用 · Explore
 
 - **图鉴 / Catalog** — 按中英文名称、别名或关键词搜索，切换网格和列表。按 `/` 聚焦搜索框。相近的词条可以共享示例组件，各自提供对应的实现提示。
+- **可调演示 / Adjustable specimens** — 在玻璃拟态、便当网格、弹簧按压等常用条目里调节参数，直接复制对应的独立 HTML 示例。
+- **场景方案 / Recipes** — 从移动运营看板、管理台、SaaS 发布页、结算、设置和知识搜索的完整任务出发，参考各状态和窄屏验收，复制实现简报或把相关模式加入工作台。
 - **收藏 / Saved** — 收藏、语言和主题保存在当前浏览器。
 - **工作台 / Studio** — 从模板或空白画布开始，调整图层、颜色、文字和画布尺寸。支持撤销与重做、JSON 项目导入导出、SVG 草图和提示词导出。
 
@@ -43,7 +46,30 @@ The skill finds patterns and adapts their recipes to your project's frontend con
 gh skill install daemonx666/interface-fieldbook interface-fieldbook --agent codex --scope project
 ```
 
-在 Codex 里试用 `$interface-fieldbook 为移动端仪表盘找 Bento 布局和加载状态，输出实现提示`。
+也可以使用 [skills CLI](https://skills.sh/docs) 安装到当前项目。
+
+```bash
+npx skills add daemonx666/interface-fieldbook --skill interface-fieldbook --agent codex
+```
+
+在 Codex 里试用：
+
+- `$interface-fieldbook 为移动端运营看板找 Bento 布局和加载状态，输出实现提示`
+- `$interface-fieldbook 走查这个页面，检查键盘焦点、弹窗关闭与焦点返回、手机触控和减少动效，给出可复现的问题与修改建议`
+
+[界面走查手册](skills/interface-fieldbook/references/page-audit.md) 记录测试范围、实际行为、修复和复测条件。
+
+## 发布与发现 · Distribution
+
+- **GitHub** — 公开仓库中的 Skill 可安装。用 `gh skill publish --dry-run` 验证目录结构，用 [GitHub 版本页](https://github.com/daemonx666/interface-fieldbook/releases) 获取已发布的版本。
+- **skills.sh** — 可通过上面的 `npx skills add` 安装。目录根据真实安装的匿名数据收录并排序。参见 [skills.sh FAQ](https://skills.sh/docs/faq)。
+- **ChatGPT / Codex 插件目录** — 仓库内的 `plugin.json` 和以下命令可生成上传 ZIP。公开上架需要用已验证的发布身份在 [OpenAI Plugins](https://platform.openai.com/plugins) 上传，完成扫描和审核。参见 [官方提交指南](https://developers.openai.com/plugins/deploy/submission)。
+
+```bash
+node scripts/package-plugin.mjs
+```
+
+[隐私说明](https://daemonx666.github.io/interface-fieldbook/privacy.html) · [支持](https://github.com/daemonx666/interface-fieldbook/issues)
 
 ## 在本地运行 · Run locally
 

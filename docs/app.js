@@ -4,6 +4,8 @@ import { motionEntries } from './motion-catalog.js';
 import { fieldNotes } from './field-notes.js';
 import { bindDemos, demoMarkup, demoMode } from './demos.js';
 import { mountStudio } from './studio.js';
+import { hasPatternLab, mountPatternLab } from './pattern-lab.js';
+import { mountRecipes } from './recipes.js';
 
 const entries = [...visualEntries, ...motionEntries, ...fieldNotes];
 const byId = new Map(entries.map(entry => [entry.id, entry]));
@@ -19,6 +21,7 @@ const filters = $('#filters');
 const detail = $('#detail');
 const query = $('#query');
 const studioRoot = $('#studio');
+const recipesRoot = $('#recipes');
 const more = $('#more');
 const pageSize = 24;
 const prefix = 'interface-fieldbook:';
@@ -31,7 +34,10 @@ let screen = 'library';
 let visible = pageSize;
 let detailId = '';
 let detailOrigin = null;
-let previousCatalog = 'library';
+let previousPage = 'library';
+let recipeId = '';
+let detailLab;
+let disposeRecipes;
 let pendingIdeas = [];
 let studio;
 let studioLanguage;
@@ -97,6 +103,7 @@ function translatePage() {
   $('.skip').textContent = t('跳至图鉴', 'Skip to catalog');
   $('#top-nav').setAttribute('aria-label', t('主导航', 'Main navigation'));
   $('[data-route="library"]').textContent = t('图鉴', 'Catalog');
+  $('[data-route="recipes"]').textContent = t('场景方案', 'Scenarios');
   $('[data-route="saved"]').textContent = t('收藏', 'Saved');
   $('[data-route="studio"]').textContent = t('工作台', 'Studio');
   $('#language').textContent = t('EN', '中文');
@@ -114,6 +121,7 @@ function translatePage() {
   $('#sort option[value="featured"]').textContent = t('推荐顺序', 'Featured');
   $('#sort option[value="name"]').textContent = t('按名称', 'By name');
   $('#prompt-index').textContent = t('提示词索引', 'Prompt index');
+  $('#privacy-link').textContent = t('隐私', 'Privacy');
   $('#contribute').textContent = t('参与贡献 ↗', 'Contribute ↗');
   setTheme();
 }
@@ -237,8 +245,14 @@ function showDetail(entry) {
     static: t('设计示意', 'Pattern illustration'),
   }[mode];
 
-  detail.innerHTML = '<div class="detail-layout"><div class="detail-preview">' + demoMarkup(entry, lang) +
-    '<p class="demo-label">' + hint + '</p></div><div class="detail-copy"><div class="detail-top"><p>' +
+  const adjustable = hasPatternLab(entry.id);
+  const preview = adjustable ? '<div class="pattern-lab-root"></div>' :
+    demoMarkup(entry, lang) + '<p class="demo-label">' + hint + '</p>';
+  detailLab?.destroy?.();
+  detailLab = undefined;
+  detail.classList.toggle('has-pattern-lab', adjustable);
+  detail.innerHTML = '<div class="detail-layout"><div class="detail-preview">' + preview +
+    '</div><div class="detail-copy"><div class="detail-top"><p>' +
     escape(localized(labels.get(entry.category))) + '</p><button type="button" autofocus class="icon-button" data-detail-action="close" aria-label="' + t('关闭详情', 'Close details') +
     '">' + svg('close') + '</button></div><h2 id="detail-title">' + escape(localized(entry.name)) +
     '</h2><p class="detail-alt" lang="' + t('en', 'zh-CN') + '">' + escape(entry.name[1 - lang]) +
@@ -250,6 +264,7 @@ function showDetail(entry) {
     t('复制链接', 'Copy link') + '" title="' + t('复制链接', 'Copy link') + '">↗</button>' +
     bookmarkButton(entry) + '</div></div></div><p role="status" id="detail-message" class="message" hidden></p>';
   if (!detail.open) detail.showModal();
+  if (adjustable) detailLab = mountPatternLab($('.pattern-lab-root'), { entry, lang, copy, notify });
 }
 
 function toggleBookmark(id) {
@@ -275,13 +290,36 @@ function toggleBookmark(id) {
   notify(saved.has(id) ? t('已加入收藏', 'Saved to your collection') : t('已取消收藏', 'Removed from saved'));
 }
 
-function renderScreen(next) {
+function pageHash() {
+  return screen === 'recipes' && recipeId ? 'recipes/' + recipeId : screen;
+}
+
+function readRoute(hash) {
+  if (hash === 'recipes' || hash.startsWith('recipes/')) {
+    return { page: 'recipes', scenario: hash.slice('recipes/'.length) };
+  }
+  return { page: hash === 'studio' || hash === 'saved' ? hash : 'library', scenario: '' };
+}
+
+function openStudio(ids) {
+  pendingIdeas = ids;
+  location.hash = 'studio';
+}
+
+function renderScreen(next, scenario = '') {
   const changed = next !== screen;
+  const recipeChanged = recipeId !== scenario;
+  disposeRecipes?.();
+  disposeRecipes = undefined;
   screen = next;
-  $('#library').hidden = screen === 'studio';
+  recipeId = scenario;
+  const isCatalog = screen === 'library' || screen === 'saved';
+  $('#library').hidden = !isCatalog;
   studioRoot.hidden = screen !== 'studio';
-  $('.skip').setAttribute('href', screen === 'studio' ? '#studio' : '#library');
-  $('.skip').textContent = screen === 'studio' ? t('跳至工作台', 'Skip to studio') : t('跳至图鉴', 'Skip to catalog');
+  recipesRoot.hidden = screen !== 'recipes';
+  $('.skip').setAttribute('href', '#' + (isCatalog ? 'library' : screen));
+  $('.skip').textContent = screen === 'studio' ? t('跳至工作台', 'Skip to studio') :
+    screen === 'recipes' ? t('跳至场景方案', 'Skip to scenarios') : t('跳至图鉴', 'Skip to catalog');
   document.querySelectorAll('[data-route]').forEach(link => {
     if (link.dataset.route === screen) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
@@ -291,7 +329,7 @@ function renderScreen(next) {
     if (!studio || studioLanguage !== lang) {
       studio?.destroy?.();
       studio = mountStudio(studioRoot, {
-        entries, lang, onClose: () => { location.hash = previousCatalog; },
+        entries, lang, onClose: () => { location.hash = previousPage; },
         notify, copy,
       });
       studioLanguage = lang;
@@ -304,7 +342,13 @@ function renderScreen(next) {
     return;
   }
 
-  previousCatalog = screen;
+  previousPage = pageHash();
+  if (screen === 'recipes') {
+    disposeRecipes = mountRecipes(recipesRoot, { entries, lang, recipeId, copy, notify, onStudio: openStudio });
+    if (changed || recipeChanged) window.scrollTo(0, 0);
+    return;
+  }
+
   if (changed) {
     category = 'all';
     visible = pageSize;
@@ -319,23 +363,30 @@ function navigate() {
   const hash = location.hash.slice(1);
   const entry = hash.startsWith('entry/') ? byId.get(hash.slice(6)) : undefined;
   if (entry) {
-    if (screen === 'studio') renderScreen(previousCatalog);
+    if (screen === 'studio') {
+      const destination = readRoute(previousPage);
+      renderScreen(destination.page, destination.scenario);
+    }
     showDetail(entry);
     return;
   }
-  const next = hash === 'studio' || hash === 'saved' ? hash : 'library';
-  const changed = next !== screen;
+  const destination = readRoute(hash);
+  const changed = destination.page !== screen || destination.scenario !== recipeId;
+  const movingBetweenRecipes = screen === 'recipes' && destination.page === 'recipes' && changed;
 
   if (detail.open) detail.close();
+  detailLab?.destroy?.();
+  detailLab = undefined;
   detailId = '';
-  if (changed) renderScreen(next);
+  if (changed) renderScreen(destination.page, destination.scenario);
+  if (movingBetweenRecipes) recipesRoot.focus({ preventScroll: true });
   if (detailOrigin?.isConnected && !changed) detailOrigin.focus();
   detailOrigin = null;
 }
 
-function backToCatalog() {
+function closeDetail() {
   if (!detail.open) return;
-  history.replaceState(null, '', '#' + screen);
+  history.replaceState(null, '', '#' + pageHash());
   navigate();
 }
 
@@ -348,13 +399,18 @@ navigate();
 bindDemos(gallery);
 bindDemos(detail);
 window.addEventListener('hashchange', navigate);
+window.addEventListener('message', event => {
+  const frame = detail.querySelector('.pattern-lab-root iframe');
+  if (detail.open && frame && event.source === frame.contentWindow &&
+      event.data?.type === 'interface-fieldbook:close-preview') closeDetail();
+});
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', setTheme);
 
 document.addEventListener('click', event => {
   const bookmark = event.target.closest('[data-bookmark]');
   if (bookmark) toggleBookmark(bookmark.dataset.bookmark);
 
-  const entryLink = event.target.closest('[data-entry], #feature-link');
+  const entryLink = event.target.closest('a[href^="#entry/"]');
   if (entryLink && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) detailOrigin = entryLink;
 });
 
@@ -362,7 +418,7 @@ $('#language').addEventListener('click', () => {
   lang = 1 - lang;
   save('language', lang);
   translatePage();
-  renderScreen(screen);
+  renderScreen(screen, recipeId);
 });
 $('#theme').addEventListener('click', () => {
   theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -397,28 +453,33 @@ more.addEventListener('click', () => {
   if (more.hidden) gallery.querySelectorAll('[data-entry]')[index]?.focus();
 });
 
-detail.addEventListener('cancel', event => { event.preventDefault(); backToCatalog(); });
+detail.addEventListener('cancel', event => { event.preventDefault(); closeDetail(); });
 detail.addEventListener('click', async event => {
   if (event.target === detail) {
     const bounds = detail.getBoundingClientRect();
     if (event.clientX < bounds.left || event.clientX > bounds.right ||
-        event.clientY < bounds.top || event.clientY > bounds.bottom) backToCatalog();
+        event.clientY < bounds.top || event.clientY > bounds.bottom) closeDetail();
     return;
   }
   const action = event.target.closest('[data-detail-action]')?.dataset.detailAction;
-  if (action === 'close') backToCatalog();
+  if (action === 'close') closeDetail();
   if (action === 'copy') reportCopy(await copy(localized(byId.get(detailId).recipe)), 'prompt');
   if (action === 'share') reportCopy(await copy(location.href), 'link');
-  if (action === 'studio') {
-    pendingIdeas = [detailId];
-    location.hash = 'studio';
-  }
+  if (action === 'studio') openStudio([detailId]);
 });
 
 document.addEventListener('keydown', event => {
   if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey &&
-      !event.target.closest?.('input, textarea, select, [contenteditable]') && screen !== 'studio' && !detail.open) {
+      !event.target.closest?.('input, textarea, select, [contenteditable]') && (screen === 'library' || screen === 'saved') && !detail.open) {
     event.preventDefault();
     query.focus();
   }
+});
+
+$('.skip').addEventListener('click', event => {
+  const target = document.getElementById(event.currentTarget.hash.slice(1));
+  if (!target) return;
+  event.preventDefault();
+  target.focus();
+  target.scrollIntoView();
 });

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "interface-fieldbook",
+  "version": "1.0.0",
+  "description": "Find bilingual UI design patterns, adapt implementation prompts, and review page behavior with Interface Fieldbook.",
+  "author": {
+    "name": "daemonx666",
+    "url": "https://github.com/daemonx666"
+  },
+  "homepage": "https://daemonx666.github.io/interface-fieldbook/",
+  "repository": "https://github.com/daemonx666/interface-fieldbook",
+  "license": "MIT",
+  "keywords": ["ui", "design", "frontend", "patterns", "accessibility", "motion", "bilingual"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Interface Fieldbook",
+        "shortDescription": "Bilingual UI design prompts",
+        "longDescription": "Find UI design and frontend implementation patterns in Chinese and English. Search the bundled catalog for layouts, visual effects, components, motion, and accessible interaction states. Adapt matching prompts to your project's existing components and conventions, or review an existing page with a structured audit checklist. Offline catalog search requires Python 3; a public text index is available when shell tools are unavailable. Specimens illustrate patterns and do not replace validation of your own application's behavior.",
+        "developerName": "daemonx666",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Find bilingual UI patterns and implementation prompts",
+          "Adapt patterns to an existing frontend project",
+          "Review page behavior and accessible interaction states"
+        ],
+        "websiteURL": "https://daemonx666.github.io/interface-fieldbook/",
+        "supportURL": "https://github.com/daemonx666/interface-fieldbook/issues",
+        "privacyPolicyURL": "https://daemonx666.github.io/interface-fieldbook/privacy.html",
+        "logo": "./docs/brand-icon.svg",
+        "composerIcon": "./docs/brand-icon.svg",
+        "defaultPrompt": [
+          "Find UI patterns for a responsive dashboard with clear loading and empty states.",
+          "Review this page for interaction, layout, and accessibility issues.",
+          "为移动端页面推荐界面模式，并提供中文实现提示和来源链接。"
+        ]
+      }
+    }
+  }
+}

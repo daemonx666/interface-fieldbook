@@ -6,9 +6,12 @@
   <meta name="description" content="界面手册 Interface Fieldbook 是开源双语 UI 设计提示词库，涵盖网页布局、CSS 动效、界面组件和无障碍设计。">
   <meta name="theme-color" content="#f6f5ef">
   <title>界面手册 · Interface Fieldbook</title>
+  <link rel="icon" href="./brand-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./demos.css">
   <link rel="stylesheet" href="./studio.css">
+  <link rel="stylesheet" href="./pattern-lab.css">
+  <link rel="stylesheet" href="./recipes.css">
   <script type="module" src="./app.js"></script>
 </head>
 <body>
@@ -21,6 +24,7 @@
       </a>
       <nav id="top-nav" class="top-nav" aria-label="主导航">
         <a href="#library" data-route="library">图鉴</a>
+        <a href="#recipes" data-route="recipes">场景方案</a>
         <a href="#saved" data-route="saved">收藏</a>
         <a href="#studio" data-route="studio">工作台</a>
       </nav>
@@ -31,7 +35,7 @@
       </div>
     </div>
   </header>
-  <main id="library" class="wrapper">
+  <main id="library" class="wrapper" tabindex="-1">
     <section id="hero" class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <h1 id="hero-title">界面手册<span>.</span></h1>
@@ -73,11 +77,13 @@
       </section>
     </div>
   </main>
-  <main id="studio" class="wrapper studio-root" hidden></main>
+  <main id="recipes" class="wrapper" tabindex="-1" hidden></main>
+  <main id="studio" class="wrapper studio-root" tabindex="-1" hidden></main>
   <footer class="site-footer">
     <div class="wrapper footer-inner">
       <span>Interface Fieldbook <span aria-hidden="true">/</span> MIT</span>
       <a href="./prompts.html" id="prompt-index">提示词索引</a>
+      <a href="./privacy.html" id="privacy-link">隐私</a>
       <a href="https://github.com/daemonx666/interface-fieldbook" id="contribute">参与贡献 ↗</a>
     </div>
   </footer>
