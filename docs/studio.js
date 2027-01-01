@@ -6,7 +6,7 @@ const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp
 const uid = () => globalThis.crypto?.randomUUID?.() || `layer-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 
 export function mountStudio(root, options = {}) {
-  const { entries = [], lang = 0, onClose = () => {}, notify = () => {}, copy, initialIdeas = [] } = options;
+  const { entries = [], search, lang = 0, onClose = () => {}, notify = () => {}, copy, initialIdeas = [] } = options;
   const en = lang === 1;
   const t = (zh, english) => en ? english : zh;
   const local = value => Array.isArray(value) ? value[lang] || value[0] : value || '';
@@ -79,8 +79,11 @@ export function mountStudio(root, options = {}) {
     return `<section class="ifs-layer ifs-type-${layer.type} ifs-tone-${layer.tone} ${selection === layer.id && !preview ? 'is-selected' : ''} ${layer.hidden ? 'is-hidden-layer' : ''}" data-layer-id="${esc(layer.id)}" data-align="${layer.align}" style="--layer-padding:${layer.padding}px" aria-label="${esc(labels[layer.type])}">${!preview ? `<span class="ifs-layer-tag">${String(index+1).padStart(2,'0')} · ${labels[layer.type]}${layer.hidden ? t(' · 已隐藏',' · Hidden') : ''}</span>` : ''}${inner}</section>`;
   }
   function libraryMarkup() {
-    const filtered = entries.filter(entry => `${local(entry.name)} ${local(entry.summary)} ${entry.category}`.toLowerCase().includes(query.toLowerCase())).slice(0,60);
-    return `<div class="ifs-library-search"><input type="search" data-studio-search value="${esc(query)}" placeholder="${t('查找灵感区块…','Find an idea…')}" aria-label="${t('查找灵感区块','Find idea blocks')}"></div><div class="ifs-library-list">${filtered.length ? filtered.map(entry => `<button type="button" class="ifs-library-entry" data-studio-action="add-entry" data-entry-id="${esc(entry.id)}"><span class="ifs-entry-symbol" aria-hidden="true">${['▤','◈','◫','◎'][String(entry.id).length%4]}</span><span><strong>${esc(local(entry.name))}</strong><small>${esc(typeof entry.category === 'string' ? entry.category : '')}</small></span><span aria-hidden="true">＋</span></button>`).join('') : `<p class="ifs-empty-note">${t('没有匹配的灵感','No matching ideas')}</p>`}</div>`;
+    return `<div class="ifs-library-search"><input type="search" maxlength="300" data-studio-search value="${esc(query)}" placeholder="${t('查找灵感区块…','Find an idea…')}" aria-label="${t('查找灵感区块','Find idea blocks')}"></div><div class="ifs-library-list">${libraryList()}</div>`;
+  }
+  function libraryList() {
+    const filtered = (query.trim() ? search(query) : entries).slice(0,60);
+    return filtered.length ? filtered.map(entry => `<button type="button" class="ifs-library-entry" data-studio-action="add-entry" data-entry-id="${esc(entry.id)}"><span class="ifs-entry-symbol" aria-hidden="true">${['▤','◈','◫','◎'][String(entry.id).length%4]}</span><span><strong>${esc(local(entry.name))}</strong><small>${esc(typeof entry.category === 'string' ? entry.category : '')}</small></span><span aria-hidden="true">＋</span></button>`).join('') : `<p class="ifs-empty-note">${t('没有匹配的灵感','No matching ideas')}</p>`;
   }
   function layersMarkup() {
     return `<div class="ifs-panel-heading"><span>${t('页面结构','PAGE STRUCTURE')}</span><span>${String(state.layers.length).padStart(2,'0')}</span></div><div class="ifs-layer-list">${state.layers.map((layer,index)=>`<div class="ifs-layer-row ${selection === layer.id ? 'is-active' : ''} ${layer.hidden ? 'is-muted' : ''}" draggable="true" data-drag-layer="${esc(layer.id)}"><span class="ifs-drag-grip" aria-hidden="true">⠿</span><button type="button" data-studio-action="select" data-id="${esc(layer.id)}" aria-pressed="${selection === layer.id}"><span class="ifs-row-index">${String(index+1).padStart(2,'0')}</span><span><strong>${esc(layer.title.split('\n')[0].slice(0,35) || labels[layer.type])}</strong><small>${labels[layer.type]}</small></span></button><button type="button" class="ifs-eye" data-studio-action="visibility" data-id="${esc(layer.id)}" aria-label="${layer.hidden ? t('显示图层','Show layer') : t('隐藏图层','Hide layer')}">${layer.hidden ? '◌' : '◉'}</button></div>`).join('')}</div><div class="ifs-add-block"><label for="ifs-add-type">${t('添加基础区块','ADD A SECTION')}</label><div><select id="ifs-add-type" data-studio-add-type>${TYPES.map(type=>`<option value="${type}">${labels[type]}</option>`).join('')}</select>${button('add-basic','＋',`aria-label="${t('添加区块','Add section')}"`)}</div></div><p class="ifs-panel-tip">${t('拖动排序 · 点击画布直接编辑文字','Drag to reorder · Edit text directly on canvas')}</p>`;
@@ -218,8 +221,7 @@ export function mountStudio(root, options = {}) {
     if(event.target.closest('[data-studio-edit]')) {requestAnimationFrame(resizeCanvas);return;}
     if(!event.target.matches('[data-studio-search]'))return;
     query=event.target.value;
-    const content=root.querySelector('.ifs-side-content'),focused=document.activeElement===event.target,pos=event.target.selectionStart;
-    content.innerHTML=libraryMarkup();if(focused){const search=content.querySelector('input');search.focus();if(search.type!=='search')search.setSelectionRange(pos,pos);}
+    root.querySelector('.ifs-library-list').innerHTML=libraryList();
   }
   function blur(event) {
     const target=event.target.closest('[data-studio-edit]');if(!target)return;

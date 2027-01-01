@@ -6,6 +6,7 @@ import { bindDemos, demoMarkup, demoMode } from './demos.js';
 import { mountStudio } from './studio.js';
 import { hasPatternLab, mountPatternLab } from './pattern-lab.js';
 import { mountRecipes } from './recipes.js';
+import { createSearch } from './search.js';
 
 const entries = [...visualEntries, ...motionEntries, ...fieldNotes];
 const byId = new Map(entries.map(entry => [entry.id, entry]));
@@ -14,6 +15,7 @@ const featured = [
   ...featuredIds.map(id => byId.get(id)).filter(Boolean),
   ...entries.filter(entry => !featuredIds.includes(entry.id)),
 ];
+const search = createSearch(entries);
 const labels = new Map(groups.flatMap(group => group.items).map(([key, zh, en]) => [key, [zh, en]]));
 const $ = selector => document.querySelector(selector);
 const gallery = $('#gallery');
@@ -52,14 +54,6 @@ const paths = {
   bookmark: '<path d="M6 4h12v16l-6-4-6 4V4Z"/>',
   close: '<path d="m6 6 12 12M18 6 6 18"/>',
   github: '<path fill="currentColor" stroke="none" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.24.8-.54v-2.06c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.15 1.72 1.15 1 1.71 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.49-.29-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.15-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.06 1.15a10.6 10.6 0 0 1 5.58 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.55.23 2.7.11 2.98.72.79 1.15 1.79 1.15 3.02 0 4.31-2.63 5.26-5.13 5.54.4.35.76 1.03.76 2.08v3.08c0 .31.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>',
-};
-
-const aliases = {
-  'glassmorphism': '磨砂玻璃 毛玻璃 frost translucent',
-  'bento-grid': '便当盒 卡片 磁贴 宫格',
-  'button-spring-press': '弹性动效 回弹 弹跳 bounce',
-  'mesh-gradient': '弥散渐变 色块',
-  'skeleton-loader': '加载 loading placeholder',
 };
 
 function read(key, fallback) {
@@ -158,17 +152,9 @@ function card(entry) {
     escape(entry.name[1 - lang]) + '</small></a>' + bookmarkButton(entry) + '</div></article>';
 }
 
-const searchIndex = new Map(entries.map(entry => [entry.id,
-  [...entry.name, ...entry.summary, ...labels.get(entry.category), ...(entry.tags || []), entry.id, aliases[entry.id] || '']
-    .join(' ').toLowerCase().normalize('NFKC'),
-]));
-
 function renderGallery() {
-  const words = query.value.toLowerCase().normalize('NFKC').trim().split(/\s+/).filter(Boolean);
-  const results = featured.filter(entry =>
-    (screen !== 'saved' || saved.has(entry.id)) && (category === 'all' || entry.category === category) &&
-    words.every(word => searchIndex.get(entry.id).includes(word)),
-  );
+  const results = (query.value.trim() ? search(query.value) : featured).filter(entry =>
+    (screen !== 'saved' || saved.has(entry.id)) && (category === 'all' || entry.category === category));
   if ($('#sort').value === 'name') {
     results.sort((a, b) => localized(a.name).localeCompare(localized(b.name), t('zh-CN', 'en')));
   }
@@ -239,7 +225,9 @@ function showDetail(entry) {
   const mode = demoMode(entry);
   const hint = {
     pointer: t('移动指针或点按预览', 'Move the pointer or tap to try'),
+    hover: t('移动指针试一试，触屏和键盘下保持静止', 'Move the pointer to try. Stays still for touch and keyboard'),
     play: t('点按预览以触发效果', 'Activate the preview to play'),
+    loop: t('点按预览以播放或暂停', 'Activate the preview to play or pause'),
     carousel: t('用箭头切换预览', 'Use the arrows to browse'),
     scroll: t('在预览内滚动', 'Scroll inside the preview'),
     static: t('设计示意', 'Pattern illustration'),
@@ -329,7 +317,7 @@ function renderScreen(next, scenario = '') {
     if (!studio || studioLanguage !== lang) {
       studio?.destroy?.();
       studio = mountStudio(studioRoot, {
-        entries, lang, onClose: () => { location.hash = previousPage; },
+        entries, search, lang, onClose: () => { location.hash = previousPage; },
         notify, copy,
       });
       studioLanguage = lang;

@@ -142,6 +142,18 @@
         "depth",
         "translucency"
       ],
+      "aliases": [
+        "磨砂玻璃",
+        "毛玻璃",
+        "液态玻璃",
+        "半透明卡片",
+        "背景模糊",
+        "透明模糊",
+        "frosted glass",
+        "liquid glass",
+        "translucent card",
+        "backdrop blur"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#glassmorphism",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/glassmorphism"
     },
@@ -163,6 +175,17 @@
       "tags": [
         "shadow",
         "tactile"
+      ],
+      "aliases": [
+        "浮雕按钮",
+        "凹凸按钮",
+        "软阴影界面",
+        "同色系阴影",
+        "凸起效果",
+        "凹陷效果",
+        "soft ui",
+        "embossed buttons",
+        "soft shadow ui"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#neumorphism",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/neumorphism"
@@ -186,6 +209,16 @@
         "raw",
         "structure"
       ],
+      "aliases": [
+        "野兽派",
+        "粗野风",
+        "原始网页风格",
+        "反设计",
+        "brutalist",
+        "web brutalism",
+        "raw html look",
+        "anti design"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#brutalism",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/brutalism"
     },
@@ -207,6 +240,17 @@
       "tags": [
         "bold",
         "hard-shadow"
+      ],
+      "aliases": [
+        "新野兽派",
+        "粗黑边框",
+        "黑边硬阴影",
+        "粗描边撞色",
+        "大色块",
+        "neubrutalism",
+        "hard shadow",
+        "thick black border",
+        "bold outlines"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#neo-brutalism",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/neo-brutalism"
@@ -230,6 +274,16 @@
         "restraint",
         "whitespace"
       ],
+      "aliases": [
+        "极简风",
+        "简约风格",
+        "留白设计",
+        "性冷淡风",
+        "大量留白",
+        "minimalist",
+        "clean design",
+        "white space"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#minimalism",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/minimalism"
     },
@@ -251,6 +305,16 @@
       "tags": [
         "material",
         "metaphor"
+      ],
+      "aliases": [
+        "拟物化",
+        "仿真质感",
+        "真实材质",
+        "仿实物界面",
+        "skeuomorphic",
+        "realistic ui",
+        "leather texture",
+        "looks like real objects"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#skeuomorphism",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/skeuomorphism"
@@ -274,6 +338,15 @@
         "solid",
         "geometry"
       ],
+      "aliases": [
+        "扁平化",
+        "扁平风",
+        "纯色无阴影",
+        "没有阴影",
+        "flat ui",
+        "metro style",
+        "no shadows"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#flat-design",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/flat-design"
     },
@@ -295,6 +368,14 @@
       "tags": [
         "grid",
         "typographic"
+      ],
+      "aliases": [
+        "瑞士风格",
+        "国际主义平面",
+        "现代主义海报",
+        "swiss design",
+        "international typographic style",
+        "helvetica poster"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#swiss-style",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/swiss-style"
@@ -318,6 +399,14 @@
         "reading",
         "publication"
       ],
+      "aliases": [
+        "杂志风",
+        "杂志排版",
+        "报刊风格",
+        "画册风格",
+        "magazine layout",
+        "newspaper style"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#editorial-design",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/editorial-design"
     },
@@ -339,6 +428,13 @@
       "tags": [
         "geometric",
         "primary-color"
+      ],
+      "aliases": [
+        "包豪斯风格",
+        "红黄蓝几何",
+        "几何图形风格",
+        "bauhaus style",
+        "primary color shapes"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bauhaus",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bauhaus"
@@ -362,6 +458,15 @@
         "symmetry",
         "ornament"
       ],
+      "aliases": [
+        "装饰主义",
+        "盖茨比风格",
+        "黑金复古",
+        "复古金色",
+        "gatsby style",
+        "black and gold",
+        "1920s style"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#art-deco",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/art-deco"
     },
@@ -383,6 +488,15 @@
       "tags": [
         "playful",
         "pattern"
+      ],
+      "aliases": [
+        "波普风",
+        "波普几何",
+        "八十年代撞色",
+        "memphis design",
+        "80s style",
+        "playful shapes",
+        "colorful shapes"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#memphis",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/memphis"
@@ -406,6 +520,17 @@
         "monospace",
         "technical"
       ],
+      "aliases": [
+        "命令行风格",
+        "黑客风",
+        "终端风",
+        "控制台界面",
+        "黑底绿字",
+        "cli style",
+        "hacker theme",
+        "retro terminal",
+        "green text on black"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#terminal-aesthetic",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/terminal-aesthetic"
     },
@@ -427,6 +552,19 @@
       "tags": [
         "chrome",
         "retro-future"
+      ],
+      "aliases": [
+        "千禧风",
+        "酸性设计",
+        "镭射金属",
+        "复古未来",
+        "蒸汽波",
+        "银色金属",
+        "y2k aesthetic",
+        "retro futurism",
+        "vaporwave",
+        "chrome style",
+        "early 2000s"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#y2k",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/y2k"
@@ -450,6 +588,15 @@
         "layering",
         "paper"
       ],
+      "aliases": [
+        "剪纸风",
+        "纸雕",
+        "折纸风格",
+        "层叠纸片",
+        "papercut",
+        "layered paper",
+        "origami style"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#paper-cut",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/paper-cut"
     },
@@ -471,6 +618,18 @@
       "tags": [
         "rounded",
         "soft"
+      ],
+      "aliases": [
+        "黏土风",
+        "粘土风格",
+        "软萌立体",
+        "圆润 3D 风格",
+        "橡皮泥",
+        "胖乎乎",
+        "果冻质感",
+        "clay ui",
+        "soft 3d",
+        "puffy ui"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#claymorphism",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/claymorphism"
@@ -494,6 +653,15 @@
         "tonal",
         "palette"
       ],
+      "aliases": [
+        "单色配色",
+        "黑白灰",
+        "同色系配色",
+        "只用一个颜色",
+        "single color theme",
+        "black and white",
+        "tonal palette"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#monochrome",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/monochrome"
     },
@@ -515,6 +683,15 @@
       "tags": [
         "curves",
         "natural"
+      ],
+      "aliases": [
+        "不规则形状",
+        "水滴形状",
+        "有机曲线",
+        "曲线图形",
+        "blob shapes",
+        "irregular shapes",
+        "fluid shapes"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#organic-shapes",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/organic-shapes"
@@ -538,6 +715,19 @@
         "grid",
         "cards"
       ],
+      "aliases": [
+        "便当盒",
+        "便当布局",
+        "宫格布局",
+        "磁贴布局",
+        "大小不一的卡片",
+        "大小格子",
+        "苹果官网格子",
+        "bento box",
+        "card grid",
+        "tile layout",
+        "apple style grid"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bento-grid",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bento-grid"
     },
@@ -559,6 +749,17 @@
       "tags": [
         "columns",
         "comparison"
+      ],
+      "aliases": [
+        "左右分屏",
+        "两栏布局",
+        "左图右文",
+        "一半图片一半文字",
+        "左右对半",
+        "对半分",
+        "half and half",
+        "two column layout",
+        "side by side"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#split-screen",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/split-screen"
@@ -582,6 +783,15 @@
         "structure",
         "application"
       ],
+      "aliases": [
+        "三栏布局",
+        "经典网页布局",
+        "页头页脚侧栏",
+        "左中右三栏",
+        "three column layout",
+        "header footer sidebar",
+        "app shell"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#holy-grail-layout",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/holy-grail-layout"
     },
@@ -603,6 +813,16 @@
       "tags": [
         "balance",
         "offset"
+      ],
+      "aliases": [
+        "不对称排版",
+        "错位布局",
+        "偏移布局",
+        "不规则布局",
+        "一边大一边小",
+        "broken grid",
+        "off grid layout",
+        "uneven columns"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#asymmetric-layout",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/asymmetric-layout"
@@ -626,6 +846,18 @@
         "gallery",
         "variable-height"
       ],
+      "aliases": [
+        "瀑布流布局",
+        "小红书布局",
+        "错落排列",
+        "不等高卡片",
+        "照片墙",
+        "高低不齐的卡片",
+        "pinterest layout",
+        "masonry grid",
+        "staggered grid",
+        "waterfall layout"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#masonry-layout",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/masonry-layout"
     },
@@ -647,6 +879,15 @@
       "tags": [
         "system",
         "responsive"
+      ],
+      "aliases": [
+        "栅格系统",
+        "网格系统",
+        "12 栏栅格",
+        "格子布局",
+        "grid system",
+        "12 column grid",
+        "css grid"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#modular-grid",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/modular-grid"
@@ -670,6 +911,18 @@
         "edge-to-edge",
         "hero"
       ],
+      "aliases": [
+        "全宽区块",
+        "铺满屏幕宽度",
+        "首屏大图",
+        "横幅",
+        "通栏",
+        "图片撑满",
+        "full width section",
+        "edge to edge",
+        "hero banner",
+        "full screen banner"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#full-bleed-section",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/full-bleed-section"
     },
@@ -691,6 +944,17 @@
       "tags": [
         "navigation",
         "shell"
+      ],
+      "aliases": [
+        "侧边栏",
+        "左侧菜单",
+        "侧边导航",
+        "后台导航",
+        "固定侧栏",
+        "sidebar navigation",
+        "side nav",
+        "left menu",
+        "admin sidebar"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#persistent-sidebar",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/persistent-sidebar"
@@ -714,6 +978,18 @@
         "monitoring",
         "metrics"
       ],
+      "aliases": [
+        "数据看板",
+        "管理后台",
+        "后台首页",
+        "数据大屏",
+        "控制台首页",
+        "报表页",
+        "admin dashboard",
+        "admin panel",
+        "kpi dashboard",
+        "analytics page"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#dashboard-layout",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/dashboard-layout"
     },
@@ -735,6 +1011,16 @@
       "tags": [
         "selection",
         "detail"
+      ],
+      "aliases": [
+        "列表详情",
+        "左列表右详情",
+        "邮箱布局",
+        "双栏详情",
+        "list detail",
+        "split view",
+        "email layout",
+        "inbox layout"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#master-detail",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/master-detail"
@@ -758,6 +1044,19 @@
         "scroll",
         "context"
       ],
+      "aliases": [
+        "吸顶",
+        "吸顶导航",
+        "粘性定位",
+        "滚动时固定",
+        "固定工具栏",
+        "固定在顶部",
+        "固钉",
+        "sticky header",
+        "sticky toolbar",
+        "position sticky",
+        "affix"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#sticky-context",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/sticky-context"
     },
@@ -779,6 +1078,15 @@
       "tags": [
         "story",
         "chapters"
+      ],
+      "aliases": [
+        "滚动讲故事",
+        "数据新闻",
+        "长图文故事",
+        "滚动故事",
+        "scroll story",
+        "story page",
+        "longform story"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scrollytelling-layout",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scrollytelling-layout"
@@ -802,6 +1110,15 @@
         "rhythm",
         "sections"
       ],
+      "aliases": [
+        "图文交替",
+        "左右交替图文",
+        "之字形布局",
+        "Z 字布局",
+        "zigzag layout",
+        "z pattern",
+        "alternating image and text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#alternating-sections",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/alternating-sections"
     },
@@ -823,6 +1140,17 @@
       "tags": [
         "article",
         "measure"
+      ],
+      "aliases": [
+        "文章页",
+        "博客正文",
+        "阅读模式",
+        "居中正文",
+        "限制行宽",
+        "article layout",
+        "blog layout",
+        "reading width",
+        "line length"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#centered-reading",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/centered-reading"
@@ -846,6 +1174,15 @@
         "sequence",
         "grouping"
       ],
+      "aliases": [
+        "卡片列表",
+        "卡片式布局",
+        "信息流卡片",
+        "竖排卡片",
+        "card list",
+        "card layout",
+        "feed cards"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#stacked-cards",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/stacked-cards"
     },
@@ -867,6 +1204,16 @@
       "tags": [
         "drawer",
         "disclosure"
+      ],
+      "aliases": [
+        "隐藏侧栏",
+        "侧滑菜单",
+        "滑出菜单",
+        "抽屉菜单",
+        "从左边滑出",
+        "off canvas menu",
+        "slide out menu",
+        "hidden sidebar"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#off-canvas-layout",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/off-canvas-layout"
@@ -890,6 +1237,16 @@
         "rail",
         "browse"
       ],
+      "aliases": [
+        "横向滚动列表",
+        "左右滑动卡片",
+        "横滑列表",
+        "一排卡片横着滑",
+        "horizontal scroll",
+        "horizontal list",
+        "netflix row",
+        "scrolling cards"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#horizontal-content-rail",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/horizontal-content-rail"
     },
@@ -911,6 +1268,15 @@
       "tags": [
         "density",
         "responsive"
+      ],
+      "aliases": [
+        "紧凑模式",
+        "宽松模式",
+        "密度切换",
+        "行高切换",
+        "compact mode",
+        "density toggle",
+        "comfortable spacing"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#adaptive-density",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/adaptive-density"
@@ -934,6 +1300,16 @@
         "color-field",
         "static"
       ],
+      "aliases": [
+        "弥散渐变",
+        "弥散光",
+        "多彩渐变",
+        "模糊色斑",
+        "色块渐变",
+        "gradient mesh",
+        "blurry gradient",
+        "color blobs"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#mesh-gradient",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/mesh-gradient"
     },
@@ -955,6 +1331,16 @@
       "tags": [
         "radial",
         "focus"
+      ],
+      "aliases": [
+        "圆形渐变",
+        "中心发光",
+        "光晕背景",
+        "从中间向外渐变",
+        "中间亮四周暗",
+        "circular gradient",
+        "center glow",
+        "glow background"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#radial-gradient",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/radial-gradient"
@@ -978,6 +1364,14 @@
         "direction",
         "color"
       ],
+      "aliases": [
+        "渐变色背景",
+        "上下渐变",
+        "双色渐变",
+        "gradient background",
+        "two color gradient",
+        "css gradient"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#linear-gradient",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/linear-gradient"
     },
@@ -999,6 +1393,15 @@
       "tags": [
         "angular",
         "sweep"
+      ],
+      "aliases": [
+        "圆锥渐变",
+        "角度渐变",
+        "色轮",
+        "扫描渐变",
+        "angular gradient",
+        "color wheel",
+        "sweep gradient"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#conic-gradient",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/conic-gradient"
@@ -1022,6 +1425,17 @@
         "grain",
         "texture"
       ],
+      "aliases": [
+        "噪点",
+        "颗粒感",
+        "磨砂质感",
+        "胶片颗粒",
+        "噪声背景",
+        "细小颗粒",
+        "film grain",
+        "grainy background",
+        "noise overlay"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#noise-texture",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/noise-texture"
     },
@@ -1043,6 +1457,16 @@
       "tags": [
         "dots",
         "grid"
+      ],
+      "aliases": [
+        "圆点背景",
+        "波点",
+        "点点背景",
+        "画布点阵",
+        "小圆点",
+        "polka dots",
+        "dotted background",
+        "dot pattern"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#dot-grid",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/dot-grid"
@@ -1066,6 +1490,15 @@
         "lines",
         "coordinate"
       ],
+      "aliases": [
+        "网格线背景",
+        "格子背景",
+        "坐标纸",
+        "工程图纸",
+        "grid lines background",
+        "blueprint grid",
+        "notebook grid"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#graph-paper",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/graph-paper"
     },
@@ -1087,6 +1520,14 @@
       "tags": [
         "squares",
         "repeat"
+      ],
+      "aliases": [
+        "黑白格",
+        "黑白相间格子",
+        "透明底格子",
+        "chess pattern",
+        "checkered pattern",
+        "transparency grid"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#checkerboard",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/checkerboard"
@@ -1110,6 +1551,15 @@
         "stripes",
         "direction"
       ],
+      "aliases": [
+        "斜条纹",
+        "斜纹",
+        "斜线背景",
+        "警示条纹",
+        "striped background",
+        "hazard stripes",
+        "slanted lines"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#diagonal-stripes",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/diagonal-stripes"
     },
@@ -1131,6 +1581,15 @@
       "tags": [
         "print",
         "dots"
+      ],
+      "aliases": [
+        "波点网屏",
+        "漫画网点",
+        "报纸印刷点",
+        "半调",
+        "comic dots",
+        "print dots",
+        "pop art dots"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#halftone-pattern",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/halftone-pattern"
@@ -1154,6 +1613,16 @@
         "image",
         "two-color"
       ],
+      "aliases": [
+        "双色调",
+        "双色图片",
+        "图片叠色",
+        "单色滤镜图片",
+        "照片染色",
+        "duotone image",
+        "two tone photo",
+        "color overlay image"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#duotone-background",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/duotone-background"
     },
@@ -1175,6 +1644,16 @@
       "tags": [
         "paper",
         "tactile"
+      ],
+      "aliases": [
+        "纸纹",
+        "牛皮纸",
+        "宣纸质感",
+        "复古纸张",
+        "旧纸张",
+        "paper texture",
+        "kraft paper",
+        "parchment background"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#paper-grain",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/paper-grain"
@@ -1198,6 +1677,15 @@
         "contours",
         "lines"
       ],
+      "aliases": [
+        "地形图",
+        "等高线背景",
+        "山脉线条",
+        "轮廓线纹理",
+        "contour lines",
+        "topo map background",
+        "map lines"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#topographic-lines",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/topographic-lines"
     },
@@ -1219,6 +1707,15 @@
       "tags": [
         "isometric",
         "repeat"
+      ],
+      "aliases": [
+        "等轴测",
+        "2.5D 图案",
+        "立方体图案",
+        "立体方块背景",
+        "isometric cubes",
+        "3d cube pattern",
+        "isometric grid"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#isometric-pattern",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/isometric-pattern"
@@ -1242,6 +1739,15 @@
         "bands",
         "atmosphere"
       ],
+      "aliases": [
+        "极光背景",
+        "北极光",
+        "梦幻光带",
+        "夜空彩光",
+        "northern lights",
+        "aurora gradient",
+        "colorful glow"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#aurora-background",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/aurora-background"
     },
@@ -1263,6 +1769,17 @@
       "tags": [
         "polygon",
         "tessellation"
+      ],
+      "aliases": [
+        "几何图案",
+        "三角形拼接",
+        "六边形蜂窝",
+        "蜂巢背景",
+        "多边形背景",
+        "honeycomb pattern",
+        "hexagon grid",
+        "triangle pattern",
+        "low poly"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#geometric-tessellation",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/geometric-tessellation"
@@ -1286,6 +1803,16 @@
         "light",
         "focal-point"
       ],
+      "aliases": [
+        "聚光灯",
+        "舞台灯光",
+        "打光效果",
+        "暗底高光",
+        "暗角",
+        "spotlight effect",
+        "stage light",
+        "vignette"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#spotlight-background",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/spotlight-background"
     },
@@ -1307,6 +1834,17 @@
       "tags": [
         "curves",
         "section"
+      ],
+      "aliases": [
+        "波浪背景",
+        "波浪分割线",
+        "曲线分隔",
+        "海浪",
+        "波浪边",
+        "wave divider",
+        "svg waves",
+        "wavy section",
+        "curved divider"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#layered-waves",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/layered-waves"
@@ -1330,6 +1868,16 @@
         "display",
         "scale"
       ],
+      "aliases": [
+        "大标题",
+        "巨大文字",
+        "超大标题",
+        "海报大字",
+        "巨型标题",
+        "huge text",
+        "giant text",
+        "big headline"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#oversized-type",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/oversized-type"
     },
@@ -1351,6 +1899,13 @@
       "tags": [
         "font-axis",
         "optical-size"
+      ],
+      "aliases": [
+        "可变字重",
+        "字体粗细可调",
+        "variable font",
+        "font weight axis",
+        "font variation"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#variable-type",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/variable-type"
@@ -1374,6 +1929,17 @@
         "headline",
         "color"
       ],
+      "aliases": [
+        "文字渐变色",
+        "彩色文字",
+        "彩虹字",
+        "标题渐变",
+        "五颜六色的字",
+        "text gradient",
+        "rainbow text",
+        "colorful headline",
+        "background clip text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gradient-text",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gradient-text"
     },
@@ -1395,6 +1961,17 @@
       "tags": [
         "stroke",
         "display"
+      ],
+      "aliases": [
+        "空心字",
+        "描边字",
+        "镂空字",
+        "线框字",
+        "只有轮廓的字",
+        "hollow text",
+        "outlined text",
+        "stroke text",
+        "text stroke"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#outline-type",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/outline-type"
@@ -1418,6 +1995,14 @@
         "code",
         "prose"
       ],
+      "aliases": [
+        "代码样式",
+        "文字里的代码",
+        "代码标签",
+        "code tag",
+        "code snippet style",
+        "backtick code"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#inline-code-type",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/inline-code-type"
     },
@@ -1439,6 +2024,17 @@
       "tags": [
         "mark",
         "search"
+      ],
+      "aliases": [
+        "荧光笔",
+        "关键词高亮",
+        "搜索结果高亮",
+        "划重点",
+        "文字底色",
+        "文字背景色",
+        "marker highlight",
+        "highlighted text",
+        "keyword highlight"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#text-highlight",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/text-highlight"
@@ -1462,6 +2058,15 @@
         "article",
         "initial"
       ],
+      "aliases": [
+        "首字母放大",
+        "第一个字放大",
+        "段首大字",
+        "第一个字特别大",
+        "big first letter",
+        "initial letter",
+        "first letter large"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#drop-cap",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/drop-cap"
     },
@@ -1483,6 +2088,16 @@
       "tags": [
         "tracking",
         "labels"
+      ],
+      "aliases": [
+        "字间距",
+        "字符间距",
+        "拉开字距",
+        "文字间隔",
+        "字太挤",
+        "kerning",
+        "text tracking",
+        "spaced out text"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#letter-spacing",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/letter-spacing"
@@ -1506,6 +2121,15 @@
         "hierarchy",
         "tokens"
       ],
+      "aliases": [
+        "字号规范",
+        "字体大小规范",
+        "标题层级",
+        "字体层级",
+        "font size scale",
+        "heading sizes",
+        "text hierarchy"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-scale",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-scale"
     },
@@ -1527,6 +2151,16 @@
       "tags": [
         "responsive",
         "clamp"
+      ],
+      "aliases": [
+        "响应式字号",
+        "字体自适应",
+        "字号随屏幕变化",
+        "流体字号",
+        "字体随屏幕缩放",
+        "responsive font size",
+        "clamp font",
+        "viewport font size"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#fluid-typography",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/fluid-typography"
@@ -1550,6 +2184,15 @@
         "alignment",
         "technical"
       ],
+      "aliases": [
+        "等宽字体",
+        "代码字体",
+        "打字机字体",
+        "monospace font",
+        "code font",
+        "fixed width font",
+        "typewriter font"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#monospace-rhythm",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/monospace-rhythm"
     },
@@ -1571,6 +2214,16 @@
       "tags": [
         "pairing",
         "editorial"
+      ],
+      "aliases": [
+        "字体搭配",
+        "衬线体",
+        "宋体配黑体",
+        "标题正文字体组合",
+        "font pairing",
+        "font combination",
+        "serif heading",
+        "mixing fonts"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#serif-sans-pairing",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/serif-sans-pairing"
@@ -1594,6 +2247,16 @@
         "writing-mode",
         "language"
       ],
+      "aliases": [
+        "竖排文字",
+        "竖着排",
+        "直排",
+        "古风排版",
+        "从上往下写",
+        "vertical text",
+        "writing mode",
+        "japanese vertical text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#vertical-writing",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/vertical-writing"
     },
@@ -1615,6 +2278,16 @@
       "tags": [
         "orientation",
         "labels"
+      ],
+      "aliases": [
+        "旋转文字",
+        "倾斜标签",
+        "侧边竖标",
+        "转 90 度的文字",
+        "斜着的字",
+        "rotated text",
+        "sideways text",
+        "angled label"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#rotated-labels",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/rotated-labels"
@@ -1638,6 +2311,15 @@
         "depth",
         "headline"
       ],
+      "aliases": [
+        "文字阴影",
+        "字体阴影",
+        "立体字",
+        "长阴影",
+        "text drop shadow",
+        "long shadow",
+        "3d text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#text-shadow",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/text-shadow"
     },
@@ -1659,6 +2341,17 @@
       "tags": [
         "mask",
         "image"
+      ],
+      "aliases": [
+        "图片填充文字",
+        "文字里放图片",
+        "文字遮罩",
+        "文字蒙版",
+        "图片填进字里",
+        "text mask",
+        "image inside text",
+        "photo text",
+        "knockout text"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#image-clipped-type",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/image-clipped-type"
@@ -1682,6 +2375,16 @@
         "numerals",
         "metrics"
       ],
+      "aliases": [
+        "数字对齐",
+        "数字等宽",
+        "数字跳动",
+        "表格数字",
+        "数字对不齐",
+        "tabular nums",
+        "aligned numbers",
+        "monospaced digits"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#tabular-numerals",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/tabular-numerals"
     },
@@ -1703,6 +2406,19 @@
       "tags": [
         "quote",
         "reading"
+      ],
+      "aliases": [
+        "引用样式",
+        "引用块",
+        "金句",
+        "大引号",
+        "用户评价",
+        "名言",
+        "blockquote",
+        "quote block",
+        "testimonial quote",
+        "big quote",
+        "quote callout"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pull-quote",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pull-quote"
@@ -1726,6 +2442,19 @@
         "action",
         "states"
       ],
+      "aliases": [
+        "主次按钮",
+        "主按钮",
+        "次要按钮",
+        "按钮样式",
+        "幽灵按钮",
+        "危险按钮",
+        "primary button",
+        "secondary button",
+        "ghost button",
+        "button variants",
+        "button styles"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-hierarchy",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-hierarchy"
     },
@@ -1747,6 +2476,18 @@
       "tags": [
         "selection",
         "exclusive"
+      ],
+      "aliases": [
+        "分段控件",
+        "切换按钮组",
+        "胶囊切换",
+        "单选按钮",
+        "月付年付切换",
+        "toggle group",
+        "button group",
+        "radio group",
+        "radio button",
+        "pill tabs"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#segmented-control",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/segmented-control"
@@ -1770,6 +2511,15 @@
         "panels",
         "keyboard"
       ],
+      "aliases": [
+        "标签页",
+        "页签",
+        "Tab 切换",
+        "标签切换",
+        "tab panel",
+        "tabbed content",
+        "tab switch"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#tabs-component",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/tabs-component"
     },
@@ -1791,6 +2541,18 @@
       "tags": [
         "disclosure",
         "content"
+      ],
+      "aliases": [
+        "手风琴",
+        "展开收起",
+        "折叠菜单",
+        "常见问题",
+        "FAQ 列表",
+        "collapse",
+        "collapsible",
+        "expand collapse",
+        "faq",
+        "disclosure"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#accordion",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/accordion"
@@ -1814,6 +2576,15 @@
         "location",
         "hierarchy"
       ],
+      "aliases": [
+        "面包屑",
+        "路径导航",
+        "层级导航",
+        "当前位置",
+        "breadcrumbs",
+        "path navigation",
+        "you are here"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#breadcrumb",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/breadcrumb"
     },
@@ -1835,6 +2606,15 @@
       "tags": [
         "results",
         "navigation"
+      ],
+      "aliases": [
+        "翻页",
+        "页码",
+        "分页器",
+        "上一页下一页",
+        "page numbers",
+        "pager",
+        "next page"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pagination",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pagination"
@@ -1858,6 +2638,23 @@
         "modal",
         "focus"
       ],
+      "aliases": [
+        "弹窗",
+        "对话框",
+        "弹出框",
+        "模态框",
+        "确认框",
+        "二次确认",
+        "删除确认",
+        "遮罩弹层",
+        "蒙层",
+        "popup",
+        "dialog box",
+        "confirm dialog",
+        "delete confirmation",
+        "alert box",
+        "overlay window"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#modal-dialog",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/modal-dialog"
     },
@@ -1879,6 +2676,17 @@
       "tags": [
         "panel",
         "editing"
+      ],
+      "aliases": [
+        "抽屉",
+        "右侧滑出",
+        "侧滑面板",
+        "侧边弹出",
+        "drawer",
+        "side panel",
+        "slide over",
+        "flyout",
+        "side sheet"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#side-drawer",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/side-drawer"
@@ -1902,6 +2710,23 @@
         "anchored",
         "context"
       ],
+      "aliases": [
+        "气泡卡片",
+        "弹出菜单",
+        "下拉菜单",
+        "悬浮卡片",
+        "气泡框",
+        "浮层",
+        "悬浮框",
+        "气泡确认框",
+        "dropdown",
+        "popup menu",
+        "hover card",
+        "floating panel",
+        "floating box",
+        "popconfirm",
+        "floating ui"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#popover",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/popover"
     },
@@ -1923,6 +2748,19 @@
       "tags": [
         "help",
         "description"
+      ],
+      "aliases": [
+        "气泡提示",
+        "悬停提示",
+        "文字提示",
+        "鼠标悬停说明",
+        "小提示",
+        "小气泡",
+        "问号说明",
+        "hover text",
+        "info bubble",
+        "hint on hover",
+        "tippy"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#tooltip",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/tooltip"
@@ -1946,6 +2784,21 @@
         "feedback",
         "status"
       ],
+      "aliases": [
+        "吐司",
+        "消息提示",
+        "操作成功提示",
+        "全局提示",
+        "通知条",
+        "右下角提示",
+        "自动消失的提示",
+        "snackbar",
+        "notification popup",
+        "success message",
+        "flash message",
+        "auto dismiss message",
+        "sonner"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#toast-notification",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/toast-notification"
     },
@@ -1967,6 +2820,17 @@
       "tags": [
         "search",
         "shortcuts"
+      ],
+      "aliases": [
+        "全局搜索",
+        "快捷命令",
+        "聚焦搜索",
+        "Ctrl K",
+        "cmd k",
+        "command menu",
+        "quick actions",
+        "spotlight search",
+        "cmdk"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#command-palette",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/command-palette"
@@ -1990,6 +2854,21 @@
         "input",
         "filter"
       ],
+      "aliases": [
+        "下拉选择",
+        "下拉框",
+        "下拉搜索",
+        "自动补全",
+        "搜索建议",
+        "联想输入",
+        "可输入下拉框",
+        "autocomplete",
+        "typeahead",
+        "searchable select",
+        "dropdown select",
+        "select box",
+        "select2"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#combobox",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/combobox"
     },
@@ -2011,6 +2890,18 @@
       "tags": [
         "date",
         "calendar"
+      ],
+      "aliases": [
+        "日历选择",
+        "选日期",
+        "时间选择",
+        "日期范围",
+        "日历控件",
+        "datepicker",
+        "calendar picker",
+        "date range",
+        "time picker",
+        "flatpickr"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#date-picker",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/date-picker"
@@ -2034,6 +2925,16 @@
         "upload",
         "progress"
       ],
+      "aliases": [
+        "上传文件",
+        "上传图片",
+        "拖拽上传",
+        "附件",
+        "image upload",
+        "upload button",
+        "attach file",
+        "drag and drop upload"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#file-upload",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/file-upload"
     },
@@ -2055,6 +2956,22 @@
       "tags": [
         "empty",
         "onboarding"
+      ],
+      "aliases": [
+        "空页面",
+        "暂无数据",
+        "无结果页",
+        "缺省页",
+        "空白页",
+        "列表为空",
+        "没有内容",
+        "什么都没有",
+        "no data",
+        "no results",
+        "blank slate",
+        "empty page",
+        "zero state",
+        "nothing here"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#empty-state",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/empty-state"
@@ -2078,6 +2995,20 @@
         "loading",
         "stability"
       ],
+      "aliases": [
+        "加载占位",
+        "加载中",
+        "加载动画",
+        "加载状态",
+        "灰色占位",
+        "灰色色块",
+        "loading",
+        "loading state",
+        "loading placeholder",
+        "shimmer",
+        "skeleton screen",
+        "content loader"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#skeleton-loader",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/skeleton-loader"
     },
@@ -2099,6 +3030,20 @@
       "tags": [
         "workflow",
         "progress"
+      ],
+      "aliases": [
+        "步骤条",
+        "流程条",
+        "进度步骤",
+        "分步表单",
+        "向导",
+        "分步进度条",
+        "第几步",
+        "progress steps",
+        "step indicator",
+        "wizard",
+        "multi step form",
+        "checkout steps"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#stepper",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/stepper"
@@ -2122,6 +3067,18 @@
         "keyboard",
         "focus"
       ],
+      "aliases": [
+        "焦点样式",
+        "聚焦轮廓",
+        "键盘选中框",
+        "看不见焦点",
+        "Tab 键选中",
+        "键盘焦点",
+        "focus ring",
+        "focus outline",
+        "focus style",
+        "keyboard focus"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#visible-focus",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/visible-focus"
     },
@@ -2143,6 +3100,18 @@
       "tags": [
         "navigation",
         "bypass"
+      ],
+      "aliases": [
+        "跳过导航",
+        "跳到正文",
+        "跳转主内容",
+        "键盘跳过菜单",
+        "skip to content",
+        "skip navigation",
+        "skip to main",
+        "jump to content",
+        "bypass navigation",
+        "skip navbar"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#skip-link",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/skip-link"
@@ -2166,6 +3135,17 @@
         "touch",
         "spacing"
       ],
+      "aliases": [
+        "点击区域",
+        "按钮太小",
+        "点不中",
+        "误触",
+        "热区",
+        "tap target",
+        "hit area",
+        "button too small",
+        "tap area"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#touch-targets",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/touch-targets"
     },
@@ -2187,6 +3167,18 @@
       "tags": [
         "motion",
         "preferences"
+      ],
+      "aliases": [
+        "减少动效",
+        "关闭动画",
+        "减弱动画",
+        "动画头晕",
+        "晕动症",
+        "关掉动画",
+        "prefers reduced motion",
+        "motion sickness",
+        "disable animation",
+        "turn off animations"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#reduced-motion",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/reduced-motion"
@@ -2210,6 +3202,17 @@
         "contrast",
         "readability"
       ],
+      "aliases": [
+        "颜色对比度",
+        "文字看不清",
+        "灰字太浅",
+        "配色对比",
+        "颜色太淡",
+        "color contrast",
+        "contrast ratio",
+        "low contrast text",
+        "wcag contrast"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#contrast-pairing",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/contrast-pairing"
     },
@@ -2231,6 +3234,18 @@
       "tags": [
         "validation",
         "recovery"
+      ],
+      "aliases": [
+        "表单错误",
+        "表单校验",
+        "表单报错",
+        "错误列表",
+        "提交失败提示",
+        "哪里填错了",
+        "form validation",
+        "form errors",
+        "error list",
+        "validation summary"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#error-summary",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/error-summary"
@@ -2254,6 +3269,20 @@
         "fields",
         "guidance"
       ],
+      "aliases": [
+        "表单校验",
+        "输入校验",
+        "实时校验",
+        "字段报错",
+        "密码强度",
+        "即时校验",
+        "填错提示",
+        "红字提示",
+        "form validation",
+        "field error",
+        "live validation",
+        "input error message"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#inline-validation",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/inline-validation"
     },
@@ -2275,6 +3304,15 @@
       "tags": [
         "dom",
         "sequence"
+      ],
+      "aliases": [
+        "读屏顺序",
+        "Tab 顺序",
+        "DOM 顺序",
+        "焦点顺序",
+        "tab order",
+        "focus order",
+        "dom order"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#logical-reading-order",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/logical-reading-order"
@@ -2298,6 +3336,16 @@
         "semantics",
         "navigation"
       ],
+      "aliases": [
+        "语义化标签",
+        "语义化 HTML",
+        "页面结构标签",
+        "读屏导航",
+        "semantic html",
+        "aria landmarks",
+        "html5 elements",
+        "page regions"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#semantic-landmarks",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/semantic-landmarks"
     },
@@ -2319,6 +3367,16 @@
       "tags": [
         "focus",
         "modal"
+      ],
+      "aliases": [
+        "弹窗焦点",
+        "焦点锁定",
+        "焦点陷阱",
+        "关闭后焦点返回",
+        "focus trap",
+        "modal focus",
+        "return focus",
+        "accessible modal"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#dialog-focus-management",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/dialog-focus-management"
@@ -2342,6 +3400,15 @@
         "live-region",
         "async"
       ],
+      "aliases": [
+        "读屏播报",
+        "动态内容播报",
+        "状态通知",
+        "aria live",
+        "live region",
+        "screen reader announcement",
+        "status message"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#live-status",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/live-status"
     },
@@ -2363,6 +3430,16 @@
       "tags": [
         "state",
         "redundancy"
+      ],
+      "aliases": [
+        "色盲友好",
+        "色弱",
+        "红绿色盲",
+        "不只靠颜色",
+        "色盲",
+        "color blind",
+        "colorblind safe",
+        "not color alone"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#beyond-color",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/beyond-color"
@@ -2386,6 +3463,15 @@
         "charts",
         "alternative"
       ],
+      "aliases": [
+        "图表无障碍",
+        "图表说明文字",
+        "图表读屏",
+        "替代文字",
+        "accessible charts",
+        "chart description",
+        "alt text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#chart-text-alternative",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/chart-text-alternative"
     },
@@ -2407,6 +3493,13 @@
       "tags": [
         "system-colors",
         "contrast"
+      ],
+      "aliases": [
+        "高对比度模式",
+        "Windows 高对比",
+        "系统配色",
+        "high contrast mode",
+        "windows contrast theme"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#forced-colors",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/forced-colors"
@@ -2430,6 +3523,18 @@
         "zoom",
         "responsive"
       ],
+      "aliases": [
+        "页面放大",
+        "放大错位",
+        "大字体适配",
+        "大字号",
+        "适老化",
+        "浏览器缩放",
+        "browser zoom",
+        "200% zoom",
+        "text resize",
+        "large text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#zoom-reflow",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/zoom-reflow"
     },
@@ -2451,6 +3556,15 @@
       "tags": [
         "links",
         "labels"
+      ],
+      "aliases": [
+        "链接文案",
+        "点击这里",
+        "超链接文字",
+        "link text",
+        "click here links",
+        "read more link",
+        "hyperlink"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#descriptive-links",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/descriptive-links"
@@ -2474,6 +3588,15 @@
         "keyboard",
         "efficiency"
       ],
+      "aliases": [
+        "快捷键",
+        "热键",
+        "组合键",
+        "键盘操作",
+        "hotkeys",
+        "shortcut keys",
+        "keybindings"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#keyboard-shortcuts",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/keyboard-shortcuts"
     },
@@ -2495,6 +3618,18 @@
       "tags": [
         "time",
         "recovery"
+      ],
+      "aliases": [
+        "会话过期",
+        "登录超时",
+        "登录失效",
+        "自动退出提醒",
+        "长时间没操作",
+        "session timeout",
+        "session expired",
+        "auto logout",
+        "inactivity warning",
+        "idle timeout"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#timeout-recovery",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/timeout-recovery"
@@ -2518,6 +3653,14 @@
         "time-series",
         "trend"
       ],
+      "aliases": [
+        "趋势图",
+        "走势图",
+        "曲线图",
+        "line graph",
+        "trend chart",
+        "time series chart"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#line-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/line-chart"
     },
@@ -2539,6 +3682,13 @@
       "tags": [
         "magnitude",
         "time-series"
+      ],
+      "aliases": [
+        "填充折线图",
+        "堆积面积图",
+        "area graph",
+        "filled line chart",
+        "stacked area"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#area-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/area-chart"
@@ -2562,6 +3712,16 @@
         "comparison",
         "categories"
       ],
+      "aliases": [
+        "柱状图",
+        "柱形图",
+        "直方图",
+        "排行图",
+        "column chart",
+        "bar graph",
+        "histogram",
+        "ranking chart"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bar-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bar-chart"
     },
@@ -2583,6 +3743,15 @@
       "tags": [
         "composition",
         "total"
+      ],
+      "aliases": [
+        "堆叠柱状图",
+        "堆积柱状图",
+        "分段柱状图",
+        "占比柱状图",
+        "stacked column",
+        "stacked chart",
+        "100% stacked bar"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#stacked-bar",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/stacked-bar"
@@ -2606,6 +3775,17 @@
         "positive-negative",
         "baseline"
       ],
+      "aliases": [
+        "正负柱状图",
+        "双向条形图",
+        "正负对比",
+        "旋风图",
+        "人口金字塔",
+        "positive negative chart",
+        "butterfly chart",
+        "tornado chart",
+        "population pyramid"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#diverging-bar",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/diverging-bar"
     },
@@ -2627,6 +3807,16 @@
       "tags": [
         "part-to-whole",
         "proportion"
+      ],
+      "aliases": [
+        "饼图",
+        "圆环图",
+        "占比图",
+        "甜甜圈图",
+        "百分比圆环",
+        "pie chart",
+        "ring chart",
+        "doughnut"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#donut-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/donut-chart"
@@ -2650,6 +3840,15 @@
         "relationship",
         "distribution"
       ],
+      "aliases": [
+        "散点",
+        "分布图",
+        "相关性图",
+        "scatter chart",
+        "xy plot",
+        "correlation chart",
+        "dot plot"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scatter-plot",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scatter-plot"
     },
@@ -2671,6 +3870,13 @@
       "tags": [
         "multivariate",
         "area"
+      ],
+      "aliases": [
+        "气泡",
+        "圆圈大小图",
+        "三个维度的图",
+        "bubble plot",
+        "sized circles"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bubble-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bubble-chart"
@@ -2694,6 +3900,15 @@
         "matrix",
         "intensity"
       ],
+      "aliases": [
+        "热图",
+        "矩阵图",
+        "颜色深浅表格",
+        "heat map",
+        "color matrix",
+        "intensity grid",
+        "correlation matrix"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#heatmap",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/heatmap"
     },
@@ -2715,6 +3930,17 @@
       "tags": [
         "hierarchy",
         "area"
+      ],
+      "aliases": [
+        "树图",
+        "矩形面积图",
+        "板块图",
+        "磁盘占用图",
+        "方块占比图",
+        "tree map",
+        "nested rectangles",
+        "disk usage chart",
+        "market map"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#treemap",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/treemap"
@@ -2738,6 +3964,16 @@
         "compact",
         "trend"
       ],
+      "aliases": [
+        "迷你图",
+        "小折线",
+        "指标小趋势",
+        "表格里的小图",
+        "mini chart",
+        "tiny chart",
+        "inline chart",
+        "trend in table"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#sparkline",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/sparkline"
     },
@@ -2759,6 +3995,16 @@
       "tags": [
         "target",
         "performance"
+      ],
+      "aliases": [
+        "目标完成图",
+        "KPI 达成",
+        "实际对比目标",
+        "油表图",
+        "target vs actual",
+        "goal chart",
+        "kpi progress",
+        "gauge chart"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bullet-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bullet-chart"
@@ -2782,6 +4028,19 @@
         "change",
         "reconciliation"
       ],
+      "aliases": [
+        "增减变化图",
+        "利润拆解",
+        "收支变化",
+        "桥图",
+        "一项项加减",
+        "收入到利润",
+        "逐项累加",
+        "累计涨跌",
+        "bridge chart",
+        "profit breakdown",
+        "cumulative change"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#waterfall-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/waterfall-chart"
     },
@@ -2803,6 +4062,17 @@
       "tags": [
         "stages",
         "conversion"
+      ],
+      "aliases": [
+        "转化漏斗",
+        "转化率图",
+        "流失分析",
+        "销售漏斗",
+        "用户流失",
+        "每步剩多少人",
+        "conversion funnel",
+        "sales funnel",
+        "drop off chart"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#funnel-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/funnel-chart"
@@ -2826,6 +4096,15 @@
         "comparison",
         "facets"
       ],
+      "aliases": [
+        "多图对比",
+        "小图阵列",
+        "分面图",
+        "一组小图表",
+        "facet chart",
+        "trellis chart",
+        "grid of charts"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#small-multiples",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/small-multiples"
     },
@@ -2847,6 +4126,17 @@
       "tags": [
         "calendar",
         "daily"
+      ],
+      "aliases": [
+        "贡献图",
+        "打卡图",
+        "GitHub 绿格子",
+        "签到日历",
+        "活跃日历",
+        "contribution graph",
+        "github activity",
+        "activity calendar",
+        "streak calendar"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#calendar-heatmap",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/calendar-heatmap"
@@ -2870,6 +4160,17 @@
         "precision",
         "sorting"
       ],
+      "aliases": [
+        "表格",
+        "表格排序",
+        "可排序表格",
+        "后台表格",
+        "数据列表",
+        "sortable table",
+        "table sorting",
+        "data grid",
+        "spreadsheet"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#data-table",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/data-table"
     },
@@ -2891,6 +4192,15 @@
       "tags": [
         "before-after",
         "change"
+      ],
+      "aliases": [
+        "前后对比图",
+        "斜率图",
+        "两点对比",
+        "排名变化",
+        "slope graph",
+        "before after chart",
+        "rank change"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#slope-chart",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/slope-chart"
@@ -2914,6 +4224,18 @@
         "navigation",
         "thumb"
       ],
+      "aliases": [
+        "底部菜单",
+        "底部标签栏",
+        "底部 Tab",
+        "App 底栏",
+        "标签栏",
+        "bottom tabs",
+        "bottom nav",
+        "tab bar",
+        "mobile menu",
+        "tabbar"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bottom-navigation",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bottom-navigation"
     },
@@ -2935,6 +4257,19 @@
       "tags": [
         "sheet",
         "context"
+      ],
+      "aliases": [
+        "底部弹窗",
+        "底部抽屉",
+        "半屏弹层",
+        "从下面弹出",
+        "动作面板",
+        "action sheet",
+        "bottom drawer",
+        "half sheet",
+        "slide up panel",
+        "actionsheet",
+        "vaul"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bottom-sheet",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bottom-sheet"
@@ -2958,6 +4293,17 @@
         "viewport",
         "insets"
       ],
+      "aliases": [
+        "刘海屏适配",
+        "安全区",
+        "全面屏适配",
+        "灵动岛",
+        "底部横条遮挡",
+        "iphone notch",
+        "safe area inset",
+        "home indicator",
+        "dynamic island"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#safe-area-layout",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/safe-area-layout"
     },
@@ -2979,6 +4325,18 @@
       "tags": [
         "gesture",
         "context"
+      ],
+      "aliases": [
+        "左滑删除",
+        "侧滑删除",
+        "滑动删除",
+        "左滑菜单",
+        "滑动单元格",
+        "swipe to delete",
+        "swipe left",
+        "swipe menu",
+        "swipeable list",
+        "swipe cell"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#swipe-actions",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/swipe-actions"
@@ -3002,6 +4360,14 @@
         "refresh",
         "gesture"
       ],
+      "aliases": [
+        "下拉更新",
+        "下拉加载",
+        "刷新列表",
+        "pull down refresh",
+        "swipe to refresh",
+        "refresh gesture"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pull-to-refresh",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pull-to-refresh"
     },
@@ -3023,6 +4389,16 @@
       "tags": [
         "primary-action",
         "floating"
+      ],
+      "aliases": [
+        "悬浮按钮",
+        "浮动按钮",
+        "右下角加号",
+        "圆形加号按钮",
+        "fab",
+        "floating button",
+        "plus button",
+        "add button"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#floating-action-button",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/floating-action-button"
@@ -3046,6 +4422,15 @@
         "ergonomics",
         "reach"
       ],
+      "aliases": [
+        "拇指热区",
+        "单手操作",
+        "大屏手机操作",
+        "手指够不到",
+        "one handed use",
+        "thumb reach",
+        "reachability"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#thumb-zone",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/thumb-zone"
     },
@@ -3067,6 +4452,15 @@
       "tags": [
         "keyboard",
         "viewport"
+      ],
+      "aliases": [
+        "键盘遮挡",
+        "输入框被键盘挡住",
+        "软键盘弹出",
+        "键盘顶起页面",
+        "keyboard covers input",
+        "virtual keyboard",
+        "on screen keyboard"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#keyboard-aware-form",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/keyboard-aware-form"
@@ -3090,6 +4484,20 @@
         "forms",
         "linear"
       ],
+      "aliases": [
+        "手机表单",
+        "表单布局",
+        "登录页",
+        "注册页",
+        "注册表单",
+        "登录表单",
+        "填写页",
+        "mobile form",
+        "form layout",
+        "login page",
+        "signup form",
+        "login form"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#single-column-form",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/single-column-form"
     },
@@ -3111,6 +4519,22 @@
       "tags": [
         "onboarding",
         "context"
+      ],
+      "aliases": [
+        "新手引导",
+        "功能引导",
+        "操作引导",
+        "引导页",
+        "首次使用提示",
+        "新手教程",
+        "蒙层引导",
+        "user onboarding",
+        "product tour",
+        "coach marks",
+        "walkthrough",
+        "first time user",
+        "driver js",
+        "intro js"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#progressive-onboarding",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/progressive-onboarding"
@@ -3134,6 +4558,17 @@
         "feed",
         "pagination"
       ],
+      "aliases": [
+        "无限滚动",
+        "无限加载",
+        "滚动加载更多",
+        "触底加载",
+        "信息流",
+        "infinite scroll",
+        "endless scroll",
+        "load more",
+        "lazy load list"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#infinite-feed",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/infinite-feed"
     },
@@ -3155,6 +4590,18 @@
       "tags": [
         "carousel",
         "snap"
+      ],
+      "aliases": [
+        "轮播图",
+        "滑动翻页",
+        "轮播卡片",
+        "圆点指示器",
+        "幻灯片",
+        "左右滑动图片",
+        "image slider",
+        "slideshow",
+        "pagination dots",
+        "swipeable cards"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#paged-carousel",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/paged-carousel"
@@ -3178,6 +4625,15 @@
         "search",
         "overlay"
       ],
+      "aliases": [
+        "搜索页",
+        "手机搜索",
+        "搜索历史",
+        "热门搜索",
+        "search screen",
+        "search overlay",
+        "recent searches"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#mobile-search-overlay",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/mobile-search-overlay"
     },
@@ -3199,6 +4655,18 @@
       "tags": [
         "actions",
         "context"
+      ],
+      "aliases": [
+        "更多菜单",
+        "三个点菜单",
+        "更多操作",
+        "长按菜单",
+        "右键菜单",
+        "three dot menu",
+        "kebab menu",
+        "overflow menu",
+        "right click menu",
+        "more options"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#context-action-menu",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/context-action-menu"
@@ -3222,6 +4690,18 @@
         "offline",
         "sync"
       ],
+      "aliases": [
+        "离线操作",
+        "断网提示",
+        "没网",
+        "弱网",
+        "网络断开",
+        "无网络",
+        "offline mode",
+        "no internet",
+        "background sync",
+        "retry when online"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#offline-queue",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/offline-queue"
     },
@@ -3243,6 +4723,17 @@
       "tags": [
         "permission",
         "trust"
+      ],
+      "aliases": [
+        "申请权限",
+        "授权弹窗",
+        "通知授权",
+        "定位权限",
+        "权限请求",
+        "permission request",
+        "ask for permission",
+        "push notification prompt",
+        "location access"
       ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#permission-primer",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/permission-primer"
@@ -3266,6 +4757,16 @@
         "picker",
         "selection"
       ],
+      "aliases": [
+        "手机选择器",
+        "滚轮选择",
+        "下拉选项",
+        "地区选择",
+        "wheel picker",
+        "ios picker",
+        "select menu",
+        "option picker"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#inline-mobile-picker",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/inline-mobile-picker"
     },
@@ -3288,6 +4789,15 @@
         "navigation",
         "detail"
       ],
+      "aliases": [
+        "手机列表详情",
+        "点进详情页",
+        "返回列表",
+        "返回保留滚动位置",
+        "list to detail",
+        "back to list",
+        "drill down"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#mobile-master-detail",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/mobile-master-detail"
     },
@@ -3307,6 +4817,18 @@
         "Draw an SVG check with stroke-dashoffset over 260 ms; play only on a success transition and retain a text status."
       ],
       "tags": [],
+      "aliases": [
+        "打勾动画",
+        "对勾动画",
+        "成功动画",
+        "完成打勾",
+        "对号",
+        "画对勾",
+        "打钩",
+        "checkmark animation",
+        "animated check",
+        "success tick"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-check-draw",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-check-draw"
     },
@@ -3326,6 +4848,15 @@
         "Pivot at the bell handle through 0, 12, -9, 5, and 0 degrees; run once for a new notification instead of looping."
       ],
       "tags": [],
+      "aliases": [
+        "铃铛动画",
+        "铃铛摇晃",
+        "通知铃铛",
+        "新消息提醒",
+        "bell animation",
+        "bell shake",
+        "notification bell"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-bell-ring",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-bell-ring"
     },
@@ -3345,6 +4876,17 @@
         "Scale the heart from .85 to 1.16 and back to 1; update aria-pressed and use a gentler contraction when unfavoriting."
       ],
       "tags": [],
+      "aliases": [
+        "点赞动画",
+        "爱心动画",
+        "收藏动画",
+        "喜欢按钮",
+        "红心",
+        "like animation",
+        "heart animation",
+        "like button",
+        "favorite animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-heart-pop",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-heart-pop"
     },
@@ -3364,6 +4906,17 @@
         "Group three SVG strokes, fade the middle stroke, and rotate the others 45 degrees at center; bind motion to the actual open state."
       ],
       "tags": [],
+      "aliases": [
+        "汉堡菜单",
+        "菜单变叉",
+        "三横线变 X",
+        "菜单按钮动画",
+        "三条杠变叉",
+        "hamburger menu",
+        "hamburger to x",
+        "burger icon",
+        "menu icon animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-menu-cross",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-menu-cross"
     },
@@ -3383,6 +4936,14 @@
         "Move a scan line inside a clipped lens; stop when the request settles and show the result count or error text."
       ],
       "tags": [],
+      "aliases": [
+        "放大镜动画",
+        "搜索图标动画",
+        "搜索中",
+        "searching animation",
+        "magnifying glass icon",
+        "search loading"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-search-scan",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-search-scan"
     },
@@ -3402,6 +4963,15 @@
         "Move the arrow up 6 px and reset at a low frequency during upload; show real progress separately and switch to a check on completion."
       ],
       "tags": [],
+      "aliases": [
+        "上传动画",
+        "上传图标",
+        "上传中",
+        "向上箭头",
+        "upload animation",
+        "upload icon",
+        "cloud upload"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-upload-arrow",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-upload-arrow"
     },
@@ -3421,6 +4991,15 @@
         "When the file is ready, lower the arrow into a tray that compresses by 2 px; keep a retry label on failure instead of playing success motion."
       ],
       "tags": [],
+      "aliases": [
+        "下载动画",
+        "下载图标",
+        "下载完成",
+        "向下箭头",
+        "download animation",
+        "download icon",
+        "download button"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-download-land",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-download-land"
     },
@@ -3440,6 +5019,17 @@
         "Rotate linearly every 900 ms while loading and ease to a stop at the current angle; preserve button size and show the last updated time."
       ],
       "tags": [],
+      "aliases": [
+        "刷新动画",
+        "刷新图标",
+        "转圈加载",
+        "旋转箭头",
+        "重新加载",
+        "loading spinner",
+        "refresh spin",
+        "reload icon",
+        "spinning icon"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-refresh-turn",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-refresh-turn"
     },
@@ -3459,6 +5049,16 @@
         "On hover and keyboard focus rotate only the lid by -14 degrees; keep the product confirmation flow, since motion alone does not imply deletion."
       ],
       "tags": [],
+      "aliases": [
+        "删除动画",
+        "删除图标",
+        "垃圾桶图标",
+        "垃圾桶开盖",
+        "delete animation",
+        "delete icon",
+        "trash can",
+        "bin icon"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-trash-lid",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-trash-lid"
     },
@@ -3478,6 +5078,15 @@
         "Keep the body fixed while the shackle pivots and rises 3 px; change the graphic and accessible name only after authorization succeeds."
       ],
       "tags": [],
+      "aliases": [
+        "解锁动画",
+        "锁图标",
+        "开锁",
+        "上锁",
+        "unlock animation",
+        "lock icon",
+        "padlock"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-lock-shackle",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-lock-shackle"
     },
@@ -3497,6 +5106,17 @@
         "Use an SVG mask for a 180 ms eyelid close and open; express visibility with button text and aria-pressed as well."
       ],
       "tags": [],
+      "aliases": [
+        "显示密码",
+        "隐藏密码",
+        "密码可见",
+        "小眼睛",
+        "眼睛睁闭",
+        "show password",
+        "password visibility",
+        "toggle password",
+        "eye icon"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-eye-reveal",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-eye-reveal"
     },
@@ -3516,6 +5136,14 @@
         "Apply a small rotateX from the top edge and transition the fill to its selected color; restore the original state with feedback if saving fails."
       ],
       "tags": [],
+      "aliases": [
+        "书签动画",
+        "收藏图标",
+        "保存动画",
+        "bookmark animation",
+        "bookmark icon",
+        "save for later"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-bookmark-fold",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-bookmark-fold"
     },
@@ -3535,6 +5163,17 @@
         "Scale four bottom-anchored bars at staggered phases; freeze when paused or muted and do not present decorative bars as measured audio levels."
       ],
       "tags": [],
+      "aliases": [
+        "音波",
+        "正在播放",
+        "音乐跳动",
+        "声音波形",
+        "均衡器",
+        "equalizer",
+        "now playing",
+        "audio bars",
+        "sound wave"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-volume-bars",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-volume-bars"
     },
@@ -3554,6 +5193,16 @@
         "Drop the pin by 12 px as its shadow tightens and darkens; animate only the new selection and avoid bouncing a dense map of pins."
       ],
       "tags": [],
+      "aliases": [
+        "定位图标",
+        "定位动画",
+        "地图标记",
+        "图钉掉落",
+        "map pin",
+        "map marker",
+        "pin drop",
+        "location icon"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-pin-bounce",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-pin-bounce"
     },
@@ -3573,6 +5222,15 @@
         "Shift the front sheet by 3 px and return it on click; show a check only after clipboard success and announce the result through a live region."
       ],
       "tags": [],
+      "aliases": [
+        "复制按钮",
+        "复制成功",
+        "一键复制",
+        "已复制",
+        "copy button",
+        "copy to clipboard",
+        "copied feedback"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-copy-stack",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-copy-stack"
     },
@@ -3592,6 +5250,15 @@
         "Drift the cloud within 4 px while keeping the sun still; provide a textual forecast and show a still frame for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "天气图标",
+        "天气动画",
+        "云朵动画",
+        "太阳和云",
+        "weather icon",
+        "weather animation",
+        "cloud animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-weather-cloud",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-weather-cloud"
     },
@@ -3611,6 +5278,17 @@
         "Stagger opacity and scale across three stars by 70 ms, keeping the sequence under 500 ms; avoid continuous flashing."
       ],
       "tags": [],
+      "aliases": [
+        "星星闪烁",
+        "闪光图标",
+        "AI 图标",
+        "魔法棒",
+        "一闪一闪",
+        "sparkles",
+        "ai icon",
+        "twinkle",
+        "magic icon"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#icon-sparkle-sequence",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/icon-sparkle-sequence"
     },
@@ -3630,6 +5308,16 @@
         "Read the click coordinates and expand a clipped circle inside the button for 420 ms; start at center for keyboard activation and preserve text contrast."
       ],
       "tags": [],
+      "aliases": [
+        "水波纹",
+        "点击波纹",
+        "按钮波纹",
+        "点击扩散",
+        "点击水波",
+        "ripple effect",
+        "material ripple",
+        "click ripple"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-ink-ripple",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-ink-ripple"
     },
@@ -3649,6 +5337,18 @@
         "Scale to .96 on pointerdown and return with a restrained spring on release; support pointercancel and Space, with no motion when disabled."
       ],
       "tags": [],
+      "aliases": [
+        "按钮回弹",
+        "按钮弹跳",
+        "弹性动效",
+        "按下缩小",
+        "点击缩放",
+        "Q 弹",
+        "bouncy button",
+        "spring animation",
+        "press scale",
+        "bounce"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-spring-press",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-spring-press"
     },
@@ -3668,6 +5368,17 @@
         "Scale an absolute pseudo-element left to right beneath the label; give focus the same response as hover and do not communicate availability by color alone."
       ],
       "tags": [],
+      "aliases": [
+        "按钮填充动画",
+        "按钮悬停效果",
+        "悬停变色",
+        "背景滑入",
+        "颜色填满按钮",
+        "button hover effect",
+        "hover fill",
+        "slide fill",
+        "background sweep"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-fill-sweep",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-fill-sweep"
     },
@@ -3687,6 +5398,15 @@
         "Move the arrow 5 px on hover or focus while keeping the label fixed; ease it back on exit and reverse direction for RTL layouts."
       ],
       "tags": [],
+      "aliases": [
+        "箭头移动",
+        "箭头滑动",
+        "按钮箭头",
+        "arrow hover",
+        "arrow slide",
+        "arrow button",
+        "cta arrow"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-arrow-travel",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-arrow-travel"
     },
@@ -3706,6 +5426,16 @@
         "Animate the dash offset of an SVG rounded rectangle over 350 ms; keep a separate visible focus ring and avoid changing layout dimensions."
       ],
       "tags": [],
+      "aliases": [
+        "边框动画",
+        "边框绘制",
+        "线条画边框",
+        "跑马灯边框",
+        "边框跑一圈",
+        "border animation",
+        "animated border",
+        "border draw"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-border-trace",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-border-trace"
     },
@@ -3725,6 +5455,19 @@
         "Move a translucent angled gradient across a pseudo-element once on interaction; reserve it for one primary button and use a steady fill for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "扫光",
+        "按钮扫光",
+        "流光按钮",
+        "闪光按钮",
+        "反光",
+        "一道光扫过",
+        "shine effect",
+        "shiny button",
+        "shimmer button",
+        "light sweep",
+        "glare"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-glint-pass",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-glint-pass"
     },
@@ -3744,6 +5487,16 @@
         "Keep the hit area fixed and offset only its inner label and icon by at most 4 px; reset on pointerleave and enable only for fine pointers."
       ],
       "tags": [],
+      "aliases": [
+        "磁吸按钮",
+        "磁力按钮",
+        "按钮跟随鼠标",
+        "按钮吸附鼠标",
+        "靠近吸过去",
+        "magnetic button",
+        "magnet effect",
+        "button follows cursor"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-magnetic-soft",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-magnetic-soft"
     },
@@ -3763,6 +5516,17 @@
         "Preserve button width and crossfade the label with a progress icon; block repeat submissions, set aria-busy, and restore a retryable label on error."
       ],
       "tags": [],
+      "aliases": [
+        "按钮加载",
+        "加载按钮",
+        "提交中",
+        "按钮转圈",
+        "按钮变圆圈",
+        "loading button",
+        "button spinner",
+        "submit loading",
+        "button loading state"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-loading-morph",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-loading-morph"
     },
@@ -3782,6 +5546,17 @@
         "After confirmed success, release eight short-lived dots using transform and opacity; make particles ignore pointer events and keep the next action unobscured."
       ],
       "tags": [],
+      "aliases": [
+        "撒花",
+        "彩纸",
+        "礼花",
+        "庆祝动画",
+        "成功特效",
+        "confetti",
+        "celebration",
+        "particle burst",
+        "fireworks"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-success-burst",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-success-burst"
     },
@@ -3801,6 +5576,17 @@
         "Keep the base fixed while the face moves down 3 px and reduces its shadow; retain the hit area and layout, returning on release."
       ],
       "tags": [],
+      "aliases": [
+        "立体按钮",
+        "3D 按钮",
+        "实体按键",
+        "机械按键",
+        "按钮按下去",
+        "3d button",
+        "push button",
+        "tactile button",
+        "keycap"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-depth-press",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-depth-press"
     },
@@ -3820,6 +5606,16 @@
         "Translate two identical labels inside a fixed-height clip and mark the duplicate aria-hidden; mirror the effect on focus without changing the button name."
       ],
       "tags": [],
+      "aliases": [
+        "按钮文字滚动",
+        "按钮文字翻转",
+        "悬停翻字",
+        "文字上下切换",
+        "rolling text",
+        "text roll",
+        "text flip hover",
+        "hover text swap"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-text-roll",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-text-roll"
     },
@@ -3839,6 +5635,15 @@
         "Use a clipped triangle and shadow to suggest a 6 px fold that opens on hover; preserve the full hit area and clear button boundary."
       ],
       "tags": [],
+      "aliases": [
+        "折角",
+        "卷角",
+        "翘起的角",
+        "贴纸撕角",
+        "page curl",
+        "folded corner",
+        "sticker peel"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-corner-peel",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-corner-peel"
     },
@@ -3858,6 +5663,15 @@
         "Expand a separate pseudo-element 4 px beyond the edge and fade it out; preserve the focus ring and avoid automatically pulsing several buttons."
       ],
       "tags": [],
+      "aliases": [
+        "脉冲按钮",
+        "按钮光圈",
+        "外圈扩散",
+        "呼吸按钮",
+        "pulse button",
+        "pulse ring",
+        "outline pulse"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-outline-expand",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-outline-expand"
     },
@@ -3877,6 +5691,16 @@
         "Update a radial gradient center through CSS variables and coalesce events with requestAnimationFrame; center it on focus and check text contrast at its brightest point."
       ],
       "tags": [],
+      "aliases": [
+        "发光按钮",
+        "按钮光效",
+        "跟随光斑",
+        "按钮鼠标光晕",
+        "glow button",
+        "glowing button",
+        "hover glow",
+        "gradient follows mouse"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-gradient-follow",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-gradient-follow"
     },
@@ -3896,6 +5720,17 @@
         "Fill progress over an 800 ms hold and reset on early release; provide a keyboard-operable confirmation alternative and trigger the action only once at completion."
       ],
       "tags": [],
+      "aliases": [
+        "长按",
+        "按住确认",
+        "长按删除",
+        "防误触按钮",
+        "按住不放",
+        "hold to confirm",
+        "long press",
+        "press and hold",
+        "hold to delete"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-hold-confirm",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-hold-confirm"
     },
@@ -3915,6 +5750,16 @@
         "Measure the selected option and animate the underlay position and width over 220 ms; use radiogroup or tabs semantics with arrow-key navigation."
       ],
       "tags": [],
+      "aliases": [
+        "滑块切换",
+        "胶囊滑动",
+        "选中背景滑动",
+        "sliding pill",
+        "sliding tab",
+        "animated tabs",
+        "active indicator",
+        "moving highlight"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-segment-indicator",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-segment-indicator"
     },
@@ -3934,6 +5779,14 @@
         "For focus-visible, expand the outer ring from 2 px to 5 px and leave it steady; ensure sufficient contrast against the background and avoid continuous pulsing."
       ],
       "tags": [],
+      "aliases": [
+        "聚焦发光",
+        "焦点动画",
+        "选中光圈",
+        "focus glow",
+        "focus animation",
+        "animated focus ring"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#button-focus-halo",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/button-focus-halo"
     },
@@ -3953,6 +5806,17 @@
         "Layer three large radial gradients with small 18-second translations; add a stable overlay behind text and use a static composite for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "动态渐变",
+        "流动渐变背景",
+        "会动的渐变",
+        "弥散渐变动画",
+        "颜色慢慢流动",
+        "animated gradient",
+        "moving gradient",
+        "flowing gradient",
+        "gradient animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-mesh-drift",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-mesh-drift"
     },
@@ -3972,6 +5836,14 @@
         "Move two blurred gradient ribbons behind content at different periods; cap blur area and layer count, falling back to still layers on constrained devices."
       ],
       "tags": [],
+      "aliases": [
+        "极光动画",
+        "动态极光",
+        "飘动光带",
+        "animated aurora",
+        "northern lights animation",
+        "light ribbons"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-aurora-ribbons",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-aurora-ribbons"
     },
@@ -3991,6 +5863,15 @@
         "Draw a sparse point field on one canvas, drift along a stable vector, and respawn at edges; pause rendering offscreen and in hidden tabs."
       ],
       "tags": [],
+      "aliases": [
+        "流动点阵",
+        "粒子流",
+        "流场",
+        "点点流动",
+        "flow field",
+        "particle flow",
+        "moving dots"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-dot-current",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-dot-current"
     },
@@ -4010,6 +5891,17 @@
         "Rotate three outlined rings around different origins with periods over 30 seconds; keep strokes faint and give content a separate opaque surface."
       ],
       "tags": [],
+      "aliases": [
+        "轨道动画",
+        "行星轨道",
+        "环绕动画",
+        "圆环旋转",
+        "绕圈转",
+        "orbit animation",
+        "orbiting circles",
+        "solar system",
+        "rotating rings"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-orbital-circles",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-orbital-circles"
     },
@@ -4029,6 +5921,18 @@
         "Morph two blobs using a small set of border-radius keyframes with modest translations; avoid per-frame path computation and stacked full-screen filters."
       ],
       "tags": [],
+      "aliases": [
+        "液体动画",
+        "流体背景",
+        "熔岩灯",
+        "变形色块",
+        "水滴融合",
+        "blob animation",
+        "morphing blob",
+        "lava lamp",
+        "gooey effect",
+        "metaballs"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-liquid-blobs",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-liquid-blobs"
     },
@@ -4048,6 +5952,14 @@
         "Loop three tileable SVG wave layers horizontally at different speeds; keep them beneath content, align the seams, and provide a still alternative."
       ],
       "tags": [],
+      "aliases": [
+        "波浪动画",
+        "海浪动画",
+        "水波背景",
+        "wave animation",
+        "animated waves",
+        "ocean waves"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-horizon-wave",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-horizon-wave"
     },
@@ -4067,6 +5979,18 @@
         "Place a linear-gradient grid on a perspective plane and move its background slowly; fade the far edge with a mask and avoid dense high-contrast lines."
       ],
       "tags": [],
+      "aliases": [
+        "赛博网格",
+        "科技感网格",
+        "霓虹网格",
+        "3D 网格地面",
+        "网格向前移动",
+        "synthwave grid",
+        "retro grid",
+        "tron grid",
+        "cyberpunk grid",
+        "3d grid floor"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-grid-travel",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-grid-travel"
     },
@@ -4086,6 +6010,18 @@
         "Move at most 24 soft particles slowly through the backdrop; set pointer-events to none and pause updates when offscreen."
       ],
       "tags": [],
+      "aliases": [
+        "粒子背景",
+        "漂浮粒子",
+        "灰尘飘浮",
+        "下雪效果",
+        "飘动的小点",
+        "particle background",
+        "floating particles",
+        "snow effect",
+        "dust particles",
+        "particles js"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-floating-grain",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-floating-grain"
     },
@@ -4105,6 +6041,16 @@
         "Rotate a conic-gradient disc inside a local container and mask its center; use a period of at least 20 seconds and avoid covering full reading surfaces."
       ],
       "tags": [],
+      "aliases": [
+        "旋转光晕",
+        "转动的光",
+        "光环旋转",
+        "雷达扫描",
+        "rotating glow",
+        "spinning light",
+        "rotating gradient",
+        "radar sweep"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-conic-orbit",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-conic-orbit"
     },
@@ -4124,6 +6070,16 @@
         "Crossfade two predefined gradient layers instead of animating many color stops; keep content surfaces stable and check text contrast throughout the cycle."
       ],
       "tags": [],
+      "aliases": [
+        "变色背景",
+        "颜色慢慢变化",
+        "渐变变色",
+        "幻彩",
+        "color changing background",
+        "color shift",
+        "hue animation",
+        "iridescent"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-prism-shift",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-prism-shift"
     },
@@ -4143,6 +6099,15 @@
         "Move one radial-gradient pseudo-element among three positions over about 16 seconds; keep text on a stable surface and avoid implying the light is interactive."
       ],
       "tags": [],
+      "aliases": [
+        "移动聚光灯",
+        "探照灯",
+        "游走的光",
+        "光斑移动",
+        "moving spotlight",
+        "searchlight",
+        "roaming light"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-spotlight-roam",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-spotlight-roam"
     },
@@ -4162,6 +6127,14 @@
         "Offset three large panels by no more than 6 px while subtly changing shadows at staggered periods; limit edges and keep the reading region still."
       ],
       "tags": [],
+      "aliases": [
+        "纸片浮动",
+        "悬浮纸张",
+        "层叠阴影动画",
+        "floating paper",
+        "floating cards",
+        "drifting shadows"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-paper-shadows",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-paper-shadows"
     },
@@ -4181,6 +6154,20 @@
         "Scale and fade three staggered rings over a cycle of at least six seconds; avoid strong luminance pulses and place content on a stable central panel."
       ],
       "tags": [],
+      "aliases": [
+        "雷达波",
+        "同心圆",
+        "圆圈扩散",
+        "声波扩散",
+        "涟漪背景",
+        "一圈圈波纹",
+        "向外扩散",
+        "concentric circles",
+        "radar rings",
+        "ripple background",
+        "sonar",
+        "expanding circles"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-radial-rings",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-radial-rings"
     },
@@ -4200,6 +6187,17 @@
         "Translate two sparse star layers slowly in one direction; avoid camera acceleration and zoom, preserving the full composition when motion is disabled."
       ],
       "tags": [],
+      "aliases": [
+        "星空背景",
+        "星空动画",
+        "宇宙背景",
+        "银河",
+        "星空层次",
+        "star background",
+        "space background",
+        "night sky",
+        "galaxy background"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-star-parallax",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-star-parallax"
     },
@@ -4219,6 +6217,18 @@
         "Use SVG stroke-dashoffset to convey direction on fixed paths; keep endpoints still and animate only active connections, also expressing status in text or line style."
       ],
       "tags": [],
+      "aliases": [
+        "流动虚线",
+        "连线动画",
+        "数据流动",
+        "流程线动画",
+        "蚂蚁线",
+        "animated dashed line",
+        "data flow animation",
+        "connection lines",
+        "marching ants",
+        "animated beam"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-dashed-paths",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-dashed-paths"
     },
@@ -4238,6 +6248,14 @@
         "Flip only one tile at a time in a sparse grid using backface-visibility; keep adjacent colors gentle and preserve the complete grid while paused."
       ],
       "tags": [],
+      "aliases": [
+        "翻转方块",
+        "色块翻转",
+        "方块动画",
+        "flipping tiles",
+        "tile flip",
+        "mosaic animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-rotating-tiles",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-rotating-tiles"
     },
@@ -4257,6 +6275,18 @@
         "Loop six narrow gradient beams with translateY at staggered delays and cap simultaneous visibility; hide decorative semantics and give text a stable surface."
       ],
       "tags": [],
+      "aliases": [
+        "光束",
+        "光线掉落",
+        "数字雨",
+        "流星雨",
+        "往下掉的光线",
+        "竖线光效",
+        "light beams",
+        "matrix rain",
+        "meteor shower",
+        "falling light"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#bg-vertical-beams",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/bg-vertical-beams"
     },
@@ -4276,6 +6306,16 @@
         "Fade the old route out and the new route in over 160 ms each; update the title, focus the new heading, and restore scroll position on back navigation."
       ],
       "tags": [],
+      "aliases": [
+        "页面切换",
+        "页面过渡",
+        "页面淡入淡出",
+        "路由动画",
+        "换页动画",
+        "page transition",
+        "page fade",
+        "route animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-route-fade",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-route-fade"
     },
@@ -4295,6 +6335,17 @@
         "Give the list card and detail cover a stable shared identifier; transition bounds and radius without duplicating interactive controls, then focus the detail heading."
       ],
       "tags": [],
+      "aliases": [
+        "共享元素",
+        "卡片展开详情",
+        "卡片放大到详情",
+        "无缝转场",
+        "shared element transition",
+        "hero animation",
+        "card to detail",
+        "expand card",
+        "view transition"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-shared-card",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-shared-card"
     },
@@ -4314,6 +6365,16 @@
         "Bring the next panel in from 24 px to the right and reverse for back navigation; retain form state, prioritize invalid fields, and reverse directions in RTL."
       ],
       "tags": [],
+      "aliases": [
+        "左右切换",
+        "下一步动画",
+        "滑动切换页面",
+        "前进后退动画",
+        "slide transition",
+        "next step animation",
+        "wizard animation",
+        "slide left"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-step-slide",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-step-slide"
     },
@@ -4333,6 +6394,14 @@
         "Fade in the scrim while the dialog rises 12 px; manage focus and inert background content on open, then restore trigger focus after the exit completes."
       ],
       "tags": [],
+      "aliases": [
+        "弹窗动画",
+        "弹窗出现",
+        "对话框动画",
+        "modal animation",
+        "popup animation",
+        "dialog open animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-dialog-rise",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-dialog-rise"
     },
@@ -4352,6 +6421,14 @@
         "Translate the sheet up from its container edge with fixed corner radii; support a close button and Escape, and threshold drag dismissal without stealing inner scrolling."
       ],
       "tags": [],
+      "aliases": [
+        "底部弹出动画",
+        "从底部滑出",
+        "底部弹窗动画",
+        "sheet animation",
+        "slide up modal",
+        "bottom drawer animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-bottom-sheet",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-bottom-sheet"
     },
@@ -4371,6 +6448,16 @@
         "Expand a side panel through grid sizing or a dedicated layout state while limiting text reflow; use an overlay on narrow screens and synchronize aria-expanded."
       ],
       "tags": [],
+      "aliases": [
+        "侧边栏展开动画",
+        "收起侧栏",
+        "侧栏折叠",
+        "内容被推开",
+        "collapsible sidebar",
+        "sidebar toggle",
+        "sidebar animation",
+        "push menu"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-panel-push",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-panel-push"
     },
@@ -4390,6 +6477,15 @@
         "Record the trigger center and reveal the new panel with a circular clip-path; keep the underlying page still until completion and crossfade for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "圆形扩散",
+        "圆形转场",
+        "从点击处展开",
+        "圆圈放大切换",
+        "circle reveal",
+        "iris transition",
+        "circular transition"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-clip-circle",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-clip-circle"
     },
@@ -4409,6 +6505,16 @@
         "Move one solid mask over the old content and off the new content within 420 ms; retain a clear loading indicator if the next state is not ready."
       ],
       "tags": [],
+      "aliases": [
+        "拉幕",
+        "幕布转场",
+        "擦除转场",
+        "百叶窗",
+        "拉开幕布",
+        "wipe transition",
+        "curtain effect",
+        "screen wipe"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-curtain-wipe",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-curtain-wipe"
     },
@@ -4428,6 +6534,14 @@
         "Use the selected region as the origin and fade with scale from .97 to 1; restore the list position on return and avoid large camera-like zooms."
       ],
       "tags": [],
+      "aliases": [
+        "缩放转场",
+        "放大进入",
+        "镜头推进",
+        "zoom transition",
+        "zoom in",
+        "scale transition"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-zoom-context",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-zoom-context"
     },
@@ -4447,6 +6561,15 @@
         "Measure label bounds and move the underline over 200 ms while panels crossfade gently; use roving tabindex and standard tab keyboard behavior."
       ],
       "tags": [],
+      "aliases": [
+        "下划线滑动",
+        "标签下划线",
+        "导航下划线动画",
+        "选中线移动",
+        "underline slide",
+        "nav underline",
+        "animated underline"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-tab-underline",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-tab-underline"
     },
@@ -4466,6 +6589,17 @@
         "Bring the new panel up while the previous layer scales to .98 and dims; make only the active layer interactive and restore focus and scroll when returning."
       ],
       "tags": [],
+      "aliases": [
+        "页面堆叠",
+        "层级推入",
+        "后退缩小",
+        "iOS 页面切换",
+        "新页盖住旧页",
+        "stack navigation",
+        "page stack",
+        "layered modal",
+        "ios push"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-stack-depth",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-stack-depth"
     },
@@ -4485,6 +6619,15 @@
         "Fade a message down 8 px into a fixed region and animate queue reordering; use status or alert appropriately and pause dismissal on hover or focus."
       ],
       "tags": [],
+      "aliases": [
+        "通知滑入",
+        "消息滑入",
+        "提示弹出动画",
+        "通知动画",
+        "toast animation",
+        "notification slide in",
+        "snackbar animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-toast-arrive",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-toast-arrive"
     },
@@ -4504,6 +6647,16 @@
         "Animate grid-template-rows from 0fr to 1fr with a clipped inner wrapper; update aria-expanded and return focus to the header before hiding focused content."
       ],
       "tags": [],
+      "aliases": [
+        "展开动画",
+        "折叠动画",
+        "手风琴动画",
+        "高度动画",
+        "expand animation",
+        "collapse animation",
+        "height animation",
+        "accordion animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-accordion-open",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-accordion-open"
     },
@@ -4523,6 +6676,18 @@
         "Use stable keys and FLIP to move retained items while new items fade in; announce the result count and cancel stale animations during rapid filtering."
       ],
       "tags": [],
+      "aliases": [
+        "筛选动画",
+        "列表重排",
+        "重新排列动画",
+        "分类切换动画",
+        "filter animation",
+        "shuffle animation",
+        "sort animation",
+        "flip animation",
+        "layout animation",
+        "isotope"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-filter-reflow",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-filter-reflow"
     },
@@ -4542,6 +6707,14 @@
         "Fade out the empty illustration, then fade the list into the same container as its height adjusts; preserve the add control position and announce the result."
       ],
       "tags": [],
+      "aliases": [
+        "空状态切换",
+        "第一条数据",
+        "内容出现",
+        "empty to filled",
+        "first item animation",
+        "content appear"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-empty-content",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-empty-content"
     },
@@ -4561,6 +6734,17 @@
         "Crossfade root theme snapshots within 200 ms using a view transition; update native form color scheme and respect both system preference and explicit choice."
       ],
       "tags": [],
+      "aliases": [
+        "深色模式切换",
+        "暗黑模式",
+        "夜间模式",
+        "主题切换",
+        "换肤",
+        "dark mode",
+        "dark mode toggle",
+        "theme switch",
+        "night mode"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-theme-fade",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-theme-fade"
     },
@@ -4580,6 +6764,14 @@
         "Reserve final dimensions for images and text, then fade the skeleton overlay over 180 ms when content is ready; avoid line-by-line flicker and set aria-busy on the container."
       ],
       "tags": [],
+      "aliases": [
+        "骨架屏消失",
+        "加载完成过渡",
+        "占位淡出",
+        "skeleton to content",
+        "loading to content",
+        "placeholder fade"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#transition-skeleton-resolve",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/transition-skeleton-resolve"
     },
@@ -4599,6 +6791,20 @@
         "Reveal semantic word groups with 35 ms staggering, opacity, and 8 px travel; expose one complete sentence to assistive technology and do not delay essential reading."
       ],
       "tags": [],
+      "aliases": [
+        "文字逐个出现",
+        "文字淡入",
+        "标题入场",
+        "逐词出现",
+        "text reveal",
+        "word by word",
+        "text fade in",
+        "headline animation",
+        "staggered text",
+        "words fly in",
+        "one word at a time",
+        "split text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-word-reveal",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-word-reveal"
     },
@@ -4618,6 +6824,14 @@
         "Clip each line and translate it up from 100% with a 60 ms stagger; recalculate lines after fonts load or width changes while preserving natural wrapping."
       ],
       "tags": [],
+      "aliases": [
+        "逐行出现",
+        "文字上滑出现",
+        "文字升起",
+        "line by line",
+        "masked text reveal",
+        "text slide up"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-line-mask",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-line-mask"
     },
@@ -4637,6 +6851,20 @@
         "Reveal grapheme clusters one at a time with brief pauses after punctuation; expose a full static accessible phrase and show the whole line when paused, avoiding body or error text."
       ],
       "tags": [],
+      "aliases": [
+        "打字机",
+        "打字机效果",
+        "逐字输入",
+        "光标闪烁",
+        "自动打字",
+        "一个字一个字出现",
+        "typewriter",
+        "typewriter effect",
+        "typing effect",
+        "typing animation",
+        "blinking cursor",
+        "typed js"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-caret-write",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-caret-write"
     },
@@ -4656,6 +6884,17 @@
         "Reserve the longest phrase width and cross-slide only after at least three seconds; provide pause and let screen readers read a fixed summary instead of every change."
       ],
       "tags": [],
+      "aliases": [
+        "文字轮播",
+        "文案切换",
+        "标题换词",
+        "循环切换文字",
+        "不停换词",
+        "rotating text",
+        "text carousel",
+        "changing words",
+        "rotating headline"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-phrase-rotate",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-phrase-rotate"
     },
@@ -4675,6 +6914,19 @@
         "Use tabular figures and clipped digit columns with consistent carry direction; animate actual data changes only and expose the final value with its unit as one accessible string."
       ],
       "tags": [],
+      "aliases": [
+        "数字滚动",
+        "滚动数字",
+        "数字翻牌",
+        "翻牌器",
+        "计数器",
+        "老虎机数字",
+        "rolling numbers",
+        "number flip",
+        "flip counter",
+        "slot machine",
+        "number flow"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-odometer",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-odometer"
     },
@@ -4694,6 +6946,17 @@
         "Interpolate from the previous to the real new value within 600 ms and format locally; do not update live regions per frame, announcing the final reading once."
       ],
       "tags": [],
+      "aliases": [
+        "数字增长",
+        "数字递增",
+        "数字动画",
+        "数字从 0 增加",
+        "count up",
+        "number animation",
+        "counter animation",
+        "counting numbers",
+        "countup"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-count-settle",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-count-settle"
     },
@@ -4713,6 +6976,15 @@
         "Split a display heading into graphemes with at most 3 px of vertical travel and 70 ms phase offsets; expose one whole phrase and provide a way to stop motion."
       ],
       "tags": [],
+      "aliases": [
+        "文字波浪",
+        "文字起伏",
+        "字母跳动",
+        "弹跳文字",
+        "wavy text",
+        "text wave",
+        "bouncing letters"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-letter-wave",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-letter-wave"
     },
@@ -4732,6 +7004,14 @@
         "Use a variable font with a wght axis and slowly vary from 450 to 600; reserve width to prevent wrapping, keep body weight fixed, and use a midpoint for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "字体粗细动画",
+        "字体变粗动画",
+        "文字呼吸",
+        "font weight animation",
+        "breathing text",
+        "pulsing text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-weight-breathe",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-weight-breathe"
     },
@@ -4751,6 +7031,14 @@
         "Transition a supported wdth axis from 95 to 105 on focus or hover; hold the outer width fixed, avoid moving adjacent content, and do not compound stretching with tracking."
       ],
       "tags": [],
+      "aliases": [
+        "文字拉伸",
+        "拉长文字",
+        "字体变宽",
+        "stretch text",
+        "elastic text",
+        "text width animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-width-stretch",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-width-stretch"
     },
@@ -4770,6 +7058,16 @@
         "Scale a separate highlight pseudo-element from the reading edge while text stays visible; reverse for RTL and use mark or a real selection state for meaning."
       ],
       "tags": [],
+      "aliases": [
+        "荧光笔动画",
+        "划线动画",
+        "高亮划过",
+        "卡拉 OK 字幕",
+        "highlighter animation",
+        "marker animation",
+        "text highlight animation",
+        "karaoke text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-highlight-sweep",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-highlight-sweep"
     },
@@ -4789,6 +7087,14 @@
         "Overlay outlined and filled text and reveal the fill with a mask; expose one copy to assistive technology and ensure adequate contrast before and after the transition."
       ],
       "tags": [],
+      "aliases": [
+        "空心变实心",
+        "文字填充动画",
+        "描边变实心",
+        "text fill animation",
+        "stroke to fill",
+        "hollow to solid"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-outline-fill",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-outline-fill"
     },
@@ -4808,6 +7114,16 @@
         "Clip a broad gradient to text and move its position for one pass on interaction; retain a solid fallback and sufficient contrast at both extremes."
       ],
       "tags": [],
+      "aliases": [
+        "文字扫光",
+        "文字闪光",
+        "流光字",
+        "发光文字",
+        "shimmer text",
+        "shiny text",
+        "text shine",
+        "glowing text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-gradient-pass",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-gradient-pass"
     },
@@ -4827,6 +7143,17 @@
         "Resolve characters left to right within 450 ms using a limited character set and fixed widths; expose the real title from the start and show it directly for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "乱码效果",
+        "文字解码",
+        "黑客文字",
+        "故障文字",
+        "随机字符",
+        "text scramble",
+        "decode text",
+        "glitch text",
+        "hacker text"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-scramble-resolve",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-scramble-resolve"
     },
@@ -4846,6 +7173,17 @@
         "Duplicate the visual word belt for a seamless loop and hide the duplicate from assistive technology; fix its height, provide pause, and pause on focus or pointer entry."
       ],
       "tags": [],
+      "aliases": [
+        "文字上下滚动",
+        "公告滚动",
+        "滚动公告",
+        "垂直跑马灯",
+        "滚动通知栏",
+        "vertical marquee",
+        "vertical ticker",
+        "scrolling announcements",
+        "notice bar"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-vertical-marquee",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-vertical-marquee"
     },
@@ -4865,6 +7203,20 @@
         "Loop two identical content strips at around 25 px per second; provide a static accessible list and pause control, keeping essential information available elsewhere."
       ],
       "tags": [],
+      "aliases": [
+        "跑马灯",
+        "走马灯",
+        "滚动字幕",
+        "横向滚动文字",
+        "弹幕",
+        "品牌 logo 滚动",
+        "marquee",
+        "scrolling text",
+        "news ticker",
+        "logo marquee",
+        "news crawl",
+        "infinite logo strip"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-horizontal-ticker",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-horizontal-ticker"
     },
@@ -4884,6 +7236,15 @@
         "Animate rotateX from 12 degrees to 0 around the baseline while fading in; run once within 500 ms and remove compositing hints afterward."
       ],
       "tags": [],
+      "aliases": [
+        "3D 文字入场",
+        "文字翻转入场",
+        "立体标题",
+        "文字倾斜",
+        "3d title",
+        "tilted text",
+        "text flip in"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-perspective-rise",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-perspective-rise"
     },
@@ -4903,6 +7264,14 @@
         "Reserve the longest word width as the old word exits upward and the new word enters from below; update on user selection and retain the complete sentence as status text."
       ],
       "tags": [],
+      "aliases": [
+        "文字替换",
+        "换词动画",
+        "单词切换",
+        "word swap",
+        "text replace",
+        "text switch animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#type-baseline-swap",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/type-baseline-swap"
     },
@@ -4922,6 +7291,16 @@
         "Keep the system cursor visible and interpolate one decorative dot in requestAnimationFrame; enable only for fine pointers and hide on window exit or reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "鼠标跟随",
+        "自定义光标",
+        "跟随小圆点",
+        "个性鼠标",
+        "custom cursor",
+        "cursor follower",
+        "mouse follower",
+        "cursor dot"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-soft-follower",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-soft-follower"
     },
@@ -4941,6 +7320,19 @@
         "Map local coordinates to at most ±5 degrees of rotateX and rotateY and reset on exit; keep a stable touch and keyboard view without shrinking the hit area."
       ],
       "tags": [],
+      "aliases": [
+        "3D 卡片",
+        "卡片倾斜",
+        "跟着鼠标倾斜",
+        "立体卡片",
+        "卡片悬停效果",
+        "3d card",
+        "3d tilt",
+        "hover tilt",
+        "tilt follows cursor",
+        "card hover effect",
+        "vanilla tilt"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-card-tilt",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-card-tilt"
     },
@@ -4960,6 +7352,15 @@
         "Drive a radial gradient center with CSS custom properties without moving content; listen within the region and place the glow near the focused control for keyboard use."
       ],
       "tags": [],
+      "aliases": [
+        "鼠标聚光灯",
+        "手电筒效果",
+        "鼠标光晕",
+        "光跟着鼠标",
+        "cursor spotlight",
+        "flashlight effect",
+        "mouse glow"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-spotlight",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-spotlight"
     },
@@ -4979,6 +7380,16 @@
         "Mask a pointer-following radial gradient to the border while keeping content opaque; use a complete stable border on focus and retain a dedicated focus indicator."
       ],
       "tags": [],
+      "aliases": [
+        "发光边框",
+        "边框发光",
+        "流光边框",
+        "边框光效",
+        "glowing border",
+        "border glow",
+        "gradient border",
+        "border beam"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-border-light",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-border-light"
     },
@@ -4998,6 +7409,15 @@
         "Split one display region into three layers offset by at most 2, 4, and 6 px; use transforms, reset on exit, and keep reading text still."
       ],
       "tags": [],
+      "aliases": [
+        "鼠标视差",
+        "多层视差",
+        "裸眼 3D",
+        "景深效果",
+        "mouse parallax",
+        "parallax hover",
+        "depth effect"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-parallax-layers",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-parallax-layers"
     },
@@ -5017,6 +7437,15 @@
         "Fade a preview in after 150 ms of hover and clamp it to the viewport; show a fixed preview region on focus and keep the image noninteractive alongside descriptive link text."
       ],
       "tags": [],
+      "aliases": [
+        "悬停预览图",
+        "鼠标放上显示图片",
+        "链接悬停图片",
+        "hover image",
+        "link preview",
+        "image on hover",
+        "hover preview"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-preview-image",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-preview-image"
     },
@@ -5036,6 +7465,15 @@
         "Show a decorative bidirectional ring inside a draggable region and contract it during drag; keep the system cursor and provide previous/next buttons and keyboard controls."
       ],
       "tags": [],
+      "aliases": [
+        "拖拽光标",
+        "可拖动提示",
+        "拖动提示",
+        "抓手光标",
+        "drag cursor",
+        "drag hint",
+        "grab cursor"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-drag-affordance",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-drag-affordance"
     },
@@ -5055,6 +7493,16 @@
         "Emit by travel distance rather than every event, cap at 18 particles, and fade within 350 ms; confine the effect to its demo region and pause in hidden tabs."
       ],
       "tags": [],
+      "aliases": [
+        "鼠标粒子",
+        "鼠标拖尾",
+        "星星拖尾",
+        "鼠标尾巴",
+        "cursor trail",
+        "mouse trail",
+        "mouse particles",
+        "sparkle cursor"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-particle-trail",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-particle-trail"
     },
@@ -5074,6 +7522,16 @@
         "Connect an anchor and local pointer coordinates with an SVG quadratic curve and a damped control point; retract to the anchor on exit and disable pointer events on decoration."
       ],
       "tags": [],
+      "aliases": [
+        "橡皮筋",
+        "弹力绳",
+        "弹性线",
+        "鼠标连线",
+        "rubber band",
+        "elastic string",
+        "spring line",
+        "rope effect"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-elastic-line",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-elastic-line"
     },
@@ -5093,6 +7551,15 @@
         "Show the corresponding high-resolution region in a fixed lens and clamp it at edges; provide full-image opening and keyboard zoom, plus an explicit zoom button on touch."
       ],
       "tags": [],
+      "aliases": [
+        "放大镜",
+        "商品放大",
+        "局部放大",
+        "magnifier",
+        "magnifying glass",
+        "image zoom",
+        "product zoom"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-image-lens",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-image-lens"
     },
@@ -5112,6 +7579,19 @@
         "Stack equally sized images and move a circular clip-path with the pointer; also provide a labeled keyboard-adjustable slider, using the slider by default on mobile."
       ],
       "tags": [],
+      "aliases": [
+        "前后对比",
+        "图片对比",
+        "刮刮卡",
+        "透视镜",
+        "拖动对比图片",
+        "修图前后",
+        "before after",
+        "image comparison",
+        "scratch card",
+        "comparison slider",
+        "xray effect"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-before-after",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-before-after"
     },
@@ -5131,6 +7611,15 @@
         "Limit the field to 80 points, apply distance-decayed repulsion, and spring back to the grid; draw on one canvas, pause offscreen, and fix the grid for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "粒子排斥",
+        "粒子散开",
+        "点阵推开",
+        "鼠标推开",
+        "particle repulsion",
+        "repel particles",
+        "interactive dots"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-grid-repulse",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-grid-repulse"
     },
@@ -5150,6 +7639,13 @@
         "Start a preview ring after 400 ms of dwell and cancel on exit; use it only for reversible previews, never automatic submission, and support the same preview on focus."
       ],
       "tags": [],
+      "aliases": [
+        "悬停进度",
+        "停留触发",
+        "圆环进度",
+        "hover progress",
+        "dwell click"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-dwell-ring",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-dwell-ring"
     },
@@ -5169,6 +7665,14 @@
         "Low-pass filter velocity between frames and cap stretching at 1.6, returning to a circle at rest; keep the system cursor and dim decoration over interactive controls."
       ],
       "tags": [],
+      "aliases": [
+        "果冻光标",
+        "光标拉伸",
+        "速度变形",
+        "jelly cursor",
+        "stretchy cursor",
+        "squash and stretch"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-velocity-stretch",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-velocity-stretch"
     },
@@ -5188,6 +7692,15 @@
         "Show after 300 ms, clamp to the viewport, and offset from the pointer; keep content noninteractive, anchor to the trigger for keyboard focus, and dismiss with Escape."
       ],
       "tags": [],
+      "aliases": [
+        "跟随提示",
+        "鼠标旁提示",
+        "提示跟着鼠标",
+        "图表悬停提示",
+        "cursor tooltip",
+        "tooltip follows mouse",
+        "chart tooltip"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-tooltip-follow",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-tooltip-follow"
     },
@@ -5207,6 +7720,16 @@
         "Move a translucent gradient and fine texture mask using local coordinates, capping tilt at 3 degrees; keep content high contrast and use a still highlight on focus."
       ],
       "tags": [],
+      "aliases": [
+        "镭射卡片",
+        "闪卡",
+        "全息卡片",
+        "宝可梦卡牌",
+        "holographic card",
+        "pokemon card",
+        "foil effect",
+        "shiny card"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-card-foil",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-card-foil"
     },
@@ -5226,6 +7749,16 @@
         "Keep at most 12 positions and draw a tapering canvas ribbon with quadratic curves; fade after 250 ms without movement and scale the canvas for device pixel ratio."
       ],
       "tags": [],
+      "aliases": [
+        "彩带拖尾",
+        "光带拖尾",
+        "画笔拖尾",
+        "丝带光标",
+        "光标尾巴",
+        "ribbon cursor",
+        "light trail",
+        "brush trail"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#pointer-trail-ribbon",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/pointer-trail-ribbon"
     },
@@ -5245,6 +7778,19 @@
         "Use native horizontal scrolling with mandatory x snapping and start-aligned cards; provide previous/next buttons, page position, and visible focus without hijacking vertical scrolling."
       ],
       "tags": [],
+      "aliases": [
+        "轮播图",
+        "滑动相册",
+        "横向滑动图片",
+        "滑动吸附",
+        "image slider",
+        "image carousel",
+        "scroll snap",
+        "swiper",
+        "card slider",
+        "slick",
+        "embla"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-snap-track",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-snap-track"
     },
@@ -5264,6 +7810,16 @@
         "Compute offsets and up to 25 degrees of rotateY from the active index; make only the center card interactive, provide buttons and arrow keys, and flatten for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "封面流",
+        "3D 轮播",
+        "立体轮播",
+        "中间大两边小",
+        "专辑封面",
+        "3d carousel",
+        "itunes album",
+        "center focus carousel"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-coverflow",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-coverflow"
     },
@@ -5283,6 +7839,16 @@
         "Slide the top card away before resetting underlying scales, showing at most three layers; provide undo and navigation, update position, and preserve stable focus."
       ],
       "tags": [],
+      "aliases": [
+        "探探滑动",
+        "左右滑卡片",
+        "叠卡",
+        "划走卡片",
+        "tinder cards",
+        "swipe cards",
+        "card deck",
+        "swipe deck"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-card-stack",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-card-stack"
     },
@@ -5302,6 +7868,14 @@
         "Crossfade the main image over 180 ms and scroll thumbnails only enough to expose the selection; use buttons with aria-current and reserve image aspect ratios."
       ],
       "tags": [],
+      "aliases": [
+        "缩略图条",
+        "底部小图",
+        "相册缩略图",
+        "thumbnail strip",
+        "thumbnail navigation",
+        "gallery thumbnails"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-filmstrip",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-filmstrip"
     },
@@ -5321,6 +7895,15 @@
         "Measure before and after layout rectangles and animate transforms with FLIP; declare image dimensions, preserve DOM reading order, and cancel stale animations during rapid resizing."
       ],
       "tags": [],
+      "aliases": [
+        "瀑布流动画",
+        "照片墙重排",
+        "响应式图片墙",
+        "列数切换",
+        "masonry animation",
+        "photo wall",
+        "responsive photo grid"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-masonry-layout",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-masonry-layout"
     },
@@ -5340,6 +7923,16 @@
         "Layer images in a fixed-aspect frame and fade only after the next image decodes; provide pause for autoplay, stop on hover or focus, and retain the current image on failure."
       ],
       "tags": [],
+      "aliases": [
+        "Banner 轮播",
+        "首页大图轮播",
+        "图片淡入淡出",
+        "背景图切换",
+        "banner slider",
+        "hero slider",
+        "image crossfade",
+        "background slideshow"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-hero-crossfade",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-hero-crossfade"
     },
@@ -5359,6 +7952,15 @@
         "Give the selected thumbnail and preview a shared visual identifier and animate only the image; load the large image first, retain thumbnail focus, and update the caption."
       ],
       "tags": [],
+      "aliases": [
+        "缩略图放大",
+        "商品图切换",
+        "点小图看大图",
+        "主图切换",
+        "product gallery",
+        "thumbnail to main",
+        "product images"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-thumb-zoom",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-thumb-zoom"
     },
@@ -5378,6 +7980,17 @@
         "Assign ring positions by index with CSS variables and rotate one fixed step per navigation; limit item count, bring the active item forward, and provide a flat list alternative with arrow keys."
       ],
       "tags": [],
+      "aliases": [
+        "旋转木马",
+        "环形轮播",
+        "圆形画廊",
+        "3D 旋转相册",
+        "转盘",
+        "circular gallery",
+        "ring carousel",
+        "rotating gallery",
+        "merry go round"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-ring-orbit",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-ring-orbit"
     },
@@ -5397,6 +8010,18 @@
         "Animate flex-grow over 240 ms and fade captions in after room is available; give each panel a focusable selection button and use stacked cards on mobile."
       ],
       "tags": [],
+      "aliases": [
+        "手风琴图片",
+        "横向手风琴",
+        "悬停展开图片",
+        "图片展开",
+        "竖条图片",
+        "图片撑宽",
+        "image accordion",
+        "expanding cards",
+        "hover expand",
+        "accordion slider"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-expand-panels",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-expand-panels"
     },
@@ -5416,6 +8041,16 @@
         "Map scrubber position to a valid index, throttle previews, and prefetch neighbors; expose range semantics, arrow keys, and item position, loading high resolution after release."
       ],
       "tags": [],
+      "aliases": [
+        "拖动看图",
+        "快速翻图",
+        "进度条拖动",
+        "时间轴拖动",
+        "scrubber",
+        "image scrubbing",
+        "timeline scrub",
+        "360 product view"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-drag-scrub",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-drag-scrub"
     },
@@ -5435,6 +8070,21 @@
         "Transition from thumbnail bounds to a centered large image and make the dimmed background inert; support Escape, close, restored focus, and keyboard panning when zoomed."
       ],
       "tags": [],
+      "aliases": [
+        "点击看大图",
+        "图片放大查看",
+        "大图预览",
+        "图片预览",
+        "全屏看图",
+        "点图片放大",
+        "lightbox",
+        "image viewer",
+        "photo viewer",
+        "click to enlarge",
+        "image modal",
+        "photoswipe",
+        "fancybox"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-lightbox-open",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-lightbox-open"
     },
@@ -5454,6 +8104,16 @@
         "Use native vertical scroll snapping in a bounded region with consistent image frames; handle arrow keys only while the reel is focused and show position and a clear exit path."
       ],
       "tags": [],
+      "aliases": [
+        "上下滑动",
+        "抖音式滑动",
+        "短视频滑动",
+        "竖向轮播",
+        "vertical carousel",
+        "tiktok scroll",
+        "reels",
+        "vertical swipe"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-vertical-reel",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-vertical-reel"
     },
@@ -5473,6 +8133,16 @@
         "Enlarge the selected item in a separate detail layer and only dim neighbors; preserve DOM order and restore the original grid position and trigger focus on close."
       ],
       "tags": [],
+      "aliases": [
+        "选中放大",
+        "其他变暗",
+        "悬停突出",
+        "网格放大",
+        "dim others",
+        "focus on hover",
+        "grid zoom",
+        "highlight selected"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-grid-focus",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-grid-focus"
     },
@@ -5492,6 +8162,18 @@
         "Translate one wide image, pause at each edge, and reverse without duplicating it into a false seamless scene; provide pause and a manual range slider, centering for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "全景图",
+        "宽图平移",
+        "长图移动",
+        "360 全景",
+        "图片缓慢移动",
+        "图片自动平移",
+        "panorama",
+        "panning image",
+        "ken burns",
+        "360 view"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-panorama-loop",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-panorama-loop"
     },
@@ -5511,6 +8193,15 @@
         "Bind image and caption tracks to one state, sliding images while gently fading captions; update the index once per navigation and announce only the active caption and position."
       ],
       "tags": [],
+      "aliases": [
+        "图文联动",
+        "图片文字同步切换",
+        "同步轮播",
+        "双向滚动",
+        "synced slider",
+        "linked carousels",
+        "two sliders"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-synced-duet",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-synced-duet"
     },
@@ -5530,6 +8221,16 @@
         "Set a small indexed rotation and horizontal gap, lifting the focused item by 8 px; provide an explicit expand button on touch and keep hit areas from overlapping when open."
       ],
       "tags": [],
+      "aliases": [
+        "扑克牌展开",
+        "扇形展开",
+        "手牌",
+        "卡片散开",
+        "card fan",
+        "playing cards",
+        "hand of cards",
+        "fan out"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-fanned-hand",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-fanned-hand"
     },
@@ -5549,6 +8250,16 @@
         "Drive progress and index from the same timer with at least five seconds per image; provide play/pause and navigation, pausing on hidden tabs or focus while preserving remaining time."
       ],
       "tags": [],
+      "aliases": [
+        "自动播放图集",
+        "限时动态",
+        "快拍",
+        "故事进度条",
+        "instagram stories",
+        "story progress",
+        "autoplay carousel",
+        "timed slideshow"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#gallery-timed-progress",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/gallery-timed-progress"
     },
@@ -5568,6 +8279,16 @@
         "Translate a round thumb within its track over about 160 ms; use a native checkbox or role=switch with synchronized checked state, busy feedback, and rollback on save failure."
       ],
       "tags": [],
+      "aliases": [
+        "开关",
+        "开关按钮",
+        "滑动开关",
+        "拨动开关",
+        "toggle",
+        "toggle switch",
+        "on off switch",
+        "ios toggle"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-toggle-thumb",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-toggle-thumb"
     },
@@ -5587,6 +8308,17 @@
         "Set the transform origin at the trigger edge and enter from scale .98 to 1 with opacity; focus the first item, support arrows and Escape, and restore trigger focus."
       ],
       "tags": [],
+      "aliases": [
+        "下拉菜单",
+        "菜单弹出",
+        "二级菜单",
+        "导航下拉",
+        "dropdown",
+        "dropdown menu",
+        "dropdown animation",
+        "submenu",
+        "nav dropdown"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-menu-unfold",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-menu-unfold"
     },
@@ -5606,6 +8338,15 @@
         "Fade the palette down 8 px and focus its search field while results transition separately; support composition input, option arrows, Escape, and request sequencing against stale results."
       ],
       "tags": [],
+      "aliases": [
+        "快捷搜索弹窗",
+        "全局搜索框",
+        "Ctrl K 搜索",
+        "cmd k",
+        "quick search",
+        "search modal",
+        "spotlight search"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-command-palette",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-command-palette"
     },
@@ -5625,6 +8366,20 @@
         "Render the dragged item on an overlay with an equal-size placeholder and FLIP neighboring items; provide move-up/down controls, announce position, and restore order on save failure."
       ],
       "tags": [],
+      "aliases": [
+        "拖拽排序",
+        "拖动排序",
+        "列表排序",
+        "调整顺序",
+        "换顺序",
+        "拖动换位置",
+        "drag and drop",
+        "drag to reorder",
+        "sortable list",
+        "drag sort",
+        "sortablejs",
+        "dnd kit"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-list-reorder",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-list-reorder"
     },
@@ -5644,6 +8399,17 @@
         "Highlight only valid targets as a card enters a lane and animate to the final slot after drop; provide a keyboard destination menu and restore the card with feedback if saving fails."
       ],
       "tags": [],
+      "aliases": [
+        "看板拖拽",
+        "任务看板",
+        "拖到另一列",
+        "卡片拖动",
+        "kanban",
+        "kanban board",
+        "trello board",
+        "drag between columns",
+        "task board"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-lane-transfer",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-lane-transfer"
     },
@@ -5663,6 +8429,15 @@
         "Lock the gesture only when horizontal movement clearly exceeds vertical movement, cap travel, and spring back; provide a focusable actions button and retain confirmation for destructive actions."
       ],
       "tags": [],
+      "aliases": [
+        "左滑删除",
+        "滑动删除动画",
+        "侧滑按钮",
+        "列表滑动",
+        "swipe to delete",
+        "swipe to reveal",
+        "swipe gesture"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-swipe-actions",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-swipe-actions"
     },
@@ -5682,6 +8457,18 @@
         "Use a native range and map its value to a CSS fill percentage; update directly during drag, allow 120 ms transitions for discrete steps, and retain a labeled unit."
       ],
       "tags": [],
+      "aliases": [
+        "滑块",
+        "滑动条",
+        "音量条",
+        "范围选择",
+        "价格区间",
+        "slider",
+        "range slider",
+        "volume slider",
+        "range input",
+        "price range"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-slider-fill",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-slider-fill"
     },
@@ -5701,6 +8488,16 @@
         "Preview a score on hover or arrows and illuminate with 40 ms staggering on commit; use radio semantics for score and maximum, restore the saved value on exit, and allow retry on failure."
       ],
       "tags": [],
+      "aliases": [
+        "星级评分",
+        "打分",
+        "评星",
+        "五星好评",
+        "star rating",
+        "rating stars",
+        "review stars",
+        "5 stars"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-rating-stars",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-rating-stars"
     },
@@ -5720,6 +8517,18 @@
         "Translate three to five buttons onto an arc with at least 44 px hit areas; use an explicit toggle, manage focus in visual order, and provide a conventional list alternative."
       ],
       "tags": [],
+      "aliases": [
+        "环形菜单",
+        "圆形菜单",
+        "扇形菜单",
+        "轮盘菜单",
+        "围着按钮的菜单",
+        "radial menu",
+        "circular menu",
+        "pie menu",
+        "speed dial",
+        "circle menu"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-radial-menu",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-radial-menu"
     },
@@ -5739,6 +8548,18 @@
         "Preserve container dimensions and briefly crossfade read-only text into an input; focus and select appropriately, provide save/cancel, and retain input plus error feedback on validation failure."
       ],
       "tags": [],
+      "aliases": [
+        "点击编辑",
+        "行内编辑",
+        "双击修改",
+        "直接修改文字",
+        "重命名",
+        "表格编辑",
+        "click to edit",
+        "edit in place",
+        "editable text",
+        "rename"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-inline-edit",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-inline-edit"
     },
@@ -5758,6 +8579,17 @@
         "Pulse only the current user's reaction icon and update a provisional count while blocking duplicates; roll back with retry feedback on server failure rather than implying success through motion alone."
       ],
       "tags": [],
+      "aliases": [
+        "点赞",
+        "点赞数",
+        "乐观更新",
+        "表情回应",
+        "like count",
+        "optimistic ui",
+        "optimistic update",
+        "emoji reaction",
+        "upvote"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-optimistic-reaction",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-optimistic-reaction"
     },
@@ -5777,6 +8609,16 @@
         "Bring increments in from 6 px below and reverse for decrements; use tabular figures, enforce bounds, throttle holds, and coalesce rapid value announcements."
       ],
       "tags": [],
+      "aliases": [
+        "加减按钮",
+        "数量选择",
+        "购物车数量",
+        "数字输入框",
+        "quantity selector",
+        "plus minus",
+        "number input",
+        "increment decrement"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-number-stepper",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-number-stepper"
     },
@@ -5796,6 +8638,14 @@
         "Accept a pull only at the scroll container top and start a request only after release beyond the threshold; retain a refresh button, retract the indicator after completion, and announce the result."
       ],
       "tags": [],
+      "aliases": [
+        "下拉刷新动画",
+        "下拉更新",
+        "拉动加载",
+        "pull down to refresh",
+        "refresh animation",
+        "pull refresh indicator"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-pull-refresh",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-pull-refresh"
     },
@@ -5815,6 +8665,16 @@
         "Count dragenter depth to prevent child-boundary flicker, then show a border and scale 1.01 for valid files; retain a file picker, validate type and size, and show errors before upload."
       ],
       "tags": [],
+      "aliases": [
+        "拖拽上传",
+        "拖文件上传",
+        "上传区域",
+        "文件拖放",
+        "drag and drop upload",
+        "drop files here",
+        "upload zone",
+        "file drop"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-dropzone",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-dropzone"
     },
@@ -5834,6 +8694,18 @@
         "After failed validation, nudge only the first invalid field by ±3 px once; show text, aria-invalid, and a linked description, using static emphasis for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "抖动",
+        "输入错误抖动",
+        "表单抖动",
+        "密码错误",
+        "填错抖一下",
+        "输入框抖动",
+        "shake animation",
+        "error shake",
+        "input shake",
+        "wrong password"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-field-error",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-field-error"
     },
@@ -5853,6 +8725,18 @@
         "Fade a toolbar into reserved space on the first selection and derive its count from actual state; use indeterminate for partial selection, retain focus on clear, and avoid shifting the list."
       ],
       "tags": [],
+      "aliases": [
+        "多选",
+        "全选",
+        "批量操作",
+        "批量删除",
+        "勾选",
+        "复选框",
+        "multi select",
+        "select all",
+        "bulk actions",
+        "checkbox"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-bulk-selection",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-bulk-selection"
     },
@@ -5872,6 +8756,14 @@
         "Expand the search field within a reserved slot and focus it once ready; keep Escape behavior consistent and do not discard existing text merely because focus leaves."
       ],
       "tags": [],
+      "aliases": [
+        "搜索框展开",
+        "搜索框动画",
+        "搜索图标展开",
+        "expanding search bar",
+        "search bar animation",
+        "search icon expand"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#interaction-search-expand",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/interaction-search-expand"
     },
@@ -5891,6 +8783,16 @@
         "Calculate clamped progress between article boundaries, preferring scroll-driven animation; exclude unrelated page footers and provide a static chapter structure for orientation."
       ],
       "tags": [],
+      "aliases": [
+        "进度条",
+        "滚动进度条",
+        "顶部进度条",
+        "文章进度",
+        "progress bar",
+        "scroll progress",
+        "scroll indicator",
+        "page progress"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-reading-progress",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-reading-progress"
     },
@@ -5910,6 +8812,22 @@
         "Trigger once at 15% visibility with IntersectionObserver, staggering by 40 ms and traveling no more than 16 px; show all content by default without scripts or for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "滚动出现",
+        "滚动渐显",
+        "依次出现",
+        "进入视口动画",
+        "淡入上移",
+        "逐个浮现",
+        "一块块出现",
+        "scroll reveal",
+        "fade in on scroll",
+        "animate on scroll",
+        "staggered animation",
+        "fade in up",
+        "aos",
+        "scrollreveal"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-stagger-reveal",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-stagger-reveal"
     },
@@ -5929,6 +8847,15 @@
         "Give cards separate sticky offsets and scale previous cards no smaller than .97; avoid cards taller than the available viewport and use normal flow on narrow screens or reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "卡片层叠滚动",
+        "滚动叠卡",
+        "卡片吸顶堆叠",
+        "一张盖一张",
+        "stacking cards",
+        "cards stack on scroll",
+        "sticky cards"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-sticky-stack",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-sticky-stack"
     },
@@ -5948,6 +8875,14 @@
         "Reserve the frame ratio, scale the image to 1.1, and translate within ±5%; keep text still, preserve native scrolling, and center the image for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "视差滚动",
+        "滚动视差",
+        "视差背景",
+        "parallax scrolling",
+        "parallax background",
+        "scroll parallax"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-image-parallax",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-image-parallax"
     },
@@ -5967,6 +8902,15 @@
         "Pin a chapter only on suitable desktop layouts and map its local progress to horizontal transform; provide clear boundaries, ordinary horizontal scrolling, and a vertical mobile layout."
       ],
       "tags": [],
+      "aliases": [
+        "横向滚动",
+        "竖滚横移",
+        "滚动横向移动",
+        "horizontal scroll section",
+        "scroll sideways",
+        "scroll jacking",
+        "pinned horizontal scroll"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-horizontal-chapter",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-horizontal-chapter"
     },
@@ -5986,6 +8930,16 @@
         "Keep the illustration sticky while text flows and select the step nearest the viewport midpoint; gently fade visuals, retain full text in DOM, and avoid focus moves or repeated announcements."
       ],
       "tags": [],
+      "aliases": [
+        "苹果官网滚动",
+        "滚动切换图片",
+        "左文右图固定",
+        "产品介绍滚动",
+        "apple scroll effect",
+        "sticky image scroll",
+        "pinned section",
+        "scroll steps"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-sticky-story",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-sticky-story"
     },
@@ -6005,6 +8959,17 @@
         "Require at least 24 px of directional travel before toggling the header and keep it visible at the top; retain it during focus or open menus and use transforms to avoid layout shifts."
       ],
       "tags": [],
+      "aliases": [
+        "导航栏隐藏",
+        "滚动隐藏导航",
+        "吸顶导航",
+        "下滑隐藏",
+        "hide header on scroll",
+        "sticky header",
+        "auto hide navbar",
+        "shrinking header",
+        "headroom js"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-header-retreat",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-header-retreat"
     },
@@ -6024,6 +8989,19 @@
         "Use native anchors and scroll-margin-top to clear the fixed header, enabling smooth scrolling only when appropriate; update the URL and focus the target heading after navigation."
       ],
       "tags": [],
+      "aliases": [
+        "平滑滚动",
+        "锚点跳转",
+        "返回顶部",
+        "回到顶部",
+        "点击目录跳转",
+        "smooth scroll",
+        "back to top",
+        "scroll to top",
+        "scroll to section",
+        "anchor link",
+        "backtop"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-anchor-travel",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-anchor-travel"
     },
@@ -6043,6 +9021,17 @@
         "Use y proximity snapping with content-driven section heights instead of forcing 100vh; allow long sections to read normally, retain scrollbars and keyboard navigation, and permit touch opt-out."
       ],
       "tags": [],
+      "aliases": [
+        "整屏滚动",
+        "全屏滚动",
+        "一屏一屏滚",
+        "滚动吸附",
+        "full page scroll",
+        "scroll snap",
+        "section by section",
+        "fullpage",
+        "fullpage js"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-snap-sections",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-snap-sections"
     },
@@ -6062,6 +9051,17 @@
         "Measure the SVG path and map local section progress to stroke-dashoffset; keep nodes and captions statically visible and show the full path for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "滚动画线",
+        "线条绘制",
+        "描边动画",
+        "路径动画",
+        "svg line drawing",
+        "draw on scroll",
+        "path animation",
+        "line drawing animation",
+        "vivus"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-svg-path",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-svg-path"
     },
@@ -6081,6 +9081,15 @@
         "Grow bars from the zero baseline to actual proportions within 500 ms while axes and units stay visible; provide a static data table and avoid replay or value resets on later scrolls."
       ],
       "tags": [],
+      "aliases": [
+        "图表动画",
+        "图表生长",
+        "柱子升起",
+        "数据入场动画",
+        "chart animation",
+        "animated chart",
+        "graph animation"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-chart-build",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-chart-build"
     },
@@ -6100,6 +9109,14 @@
         "Map local scroll progress to an inset clip while the image stays still; complete the reveal before the section exits, provide important information in text, and remove the mask for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "图片揭开",
+        "滚动揭示图片",
+        "图片遮罩出现",
+        "image reveal",
+        "image mask reveal",
+        "reveal image on scroll"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-curtain-image",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-curtain-image"
     },
@@ -6119,6 +9136,18 @@
         "Determine the active section from heading positions and IntersectionObserver, moving the marker only within the contents list; synchronize aria-current, prioritize clicks, and avoid boundary jitter."
       ],
       "tags": [],
+      "aliases": [
+        "目录高亮",
+        "目录跟随",
+        "侧边目录",
+        "文章目录",
+        "文档目录",
+        "当前章节高亮",
+        "scrollspy",
+        "table of contents",
+        "toc highlight",
+        "active section"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-section-marker",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-section-marker"
     },
@@ -6138,6 +9167,15 @@
         "Map scale from 1.04 to 1 and settle corner radii during the first half-screen; keep article layout stable, avoid obstructive full-screen pinning, and use the final state for reduced motion."
       ],
       "tags": [],
+      "aliases": [
+        "首图缩小",
+        "首屏缩放",
+        "大图滚动缩小",
+        "封面收缩",
+        "hero shrink on scroll",
+        "hero zoom out",
+        "scale down hero"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-hero-settle",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-hero-settle"
     },
@@ -6157,6 +9195,17 @@
         "Constrain connector growth to the timeline and emphasize each node as it is passed; keep dates, headings, and content readable from the start without frequent live announcements."
       ],
       "tags": [],
+      "aliases": [
+        "时间线",
+        "时间轴",
+        "发展历程",
+        "里程碑",
+        "公司大事记",
+        "timeline",
+        "vertical timeline",
+        "milestones",
+        "roadmap"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-timeline-growth",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-timeline-growth"
     },
@@ -6176,6 +9225,14 @@
         "Smooth scroll velocity and limit belt speed to 10–40 px per second, easing direction changes; provide pause, keep body text still, and settle to slow or still when scrolling stops."
       ],
       "tags": [],
+      "aliases": [
+        "滚动跑马灯",
+        "随滚动移动的文字",
+        "滚动变速文字",
+        "scroll marquee",
+        "scroll velocity text",
+        "velocity marquee"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-direction-ticker",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-direction-ticker"
     },
@@ -6195,6 +9252,13 @@
         "Place the footer after main content and use local clipping for an uncover effect while retaining real document height; keep footer links keyboard-accessible and avoid negative stacking that blocks clicks."
       ],
       "tags": [],
+      "aliases": [
+        "页脚",
+        "页脚揭开",
+        "底部露出",
+        "footer reveal",
+        "reveal footer"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#scroll-footer-uncover",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/scroll-footer-uncover"
     },
@@ -6218,6 +9282,18 @@
         "i18n",
         "阿拉伯语"
       ],
+      "aliases": [
+        "从右到左",
+        "阿拉伯语布局",
+        "镜像布局",
+        "多语言布局",
+        "国际化",
+        "right to left",
+        "arabic layout",
+        "mirrored layout",
+        "internationalization",
+        "rtl layout"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#locale-direction-switch",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/locale-direction-switch"
     },
@@ -6237,6 +9313,18 @@
         "Track focus by data ID. Scroll and mount an offscreen target before moving focus. Expose item counts and move focus to a neighbor after deletion. Test when search shrinks the list."
       ],
       "tags": [],
+      "aliases": [
+        "虚拟滚动",
+        "长列表",
+        "大数据列表",
+        "列表卡顿",
+        "虚拟列表",
+        "virtual scroll",
+        "virtualized list",
+        "long list performance",
+        "large list",
+        "react window"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#windowed-keyboard-list",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/windowed-keyboard-list"
     },
@@ -6256,6 +9344,17 @@
         "Draw the reference as a dashed line with a label and units. Keep the label anchored as the axis changes. Encode above-target values with a second cue and include the difference in a table."
       ],
       "tags": [],
+      "aliases": [
+        "目标线",
+        "基准线",
+        "平均线",
+        "阈值线",
+        "警戒线",
+        "target line",
+        "threshold line",
+        "average line",
+        "goal line"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#inset-reference-line",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/inset-reference-line"
     },
@@ -6275,6 +9374,18 @@
         "Draw a translucent band around the projected line, and name the interval definition. Mark the start of forecasting and use a distinct stroke. Retain a text alternative on small screens."
       ],
       "tags": [],
+      "aliases": [
+        "预测区间",
+        "置信区间",
+        "误差带",
+        "误差范围",
+        "预测线",
+        "预测范围",
+        "confidence interval",
+        "forecast band",
+        "error band",
+        "prediction range"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#annotated-uncertainty",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/annotated-uncertainty"
     },
@@ -6294,6 +9405,15 @@
         "Place the action below content with safe-area padding. When the keyboard opens, reveal the active field and let the action bar return to document flow. Preserve the order in landscape and large text."
       ],
       "tags": [],
+      "aliases": [
+        "吸底按钮",
+        "底部按钮",
+        "底部操作栏",
+        "单手操作",
+        "sticky bottom button",
+        "bottom action bar",
+        "fixed cta"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#single-hand-action-zone",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/single-hand-action-zone"
     },
@@ -6313,6 +9433,18 @@
         "Expose local save, queued, synced, and conflict states. Retry after reconnecting while retaining the same draft ID. Show both versions and let the user resolve conflicts."
       ],
       "tags": [],
+      "aliases": [
+        "自动保存",
+        "草稿保存",
+        "本地草稿",
+        "保存状态",
+        "同步冲突",
+        "autosave",
+        "draft saved",
+        "saving indicator",
+        "sync status",
+        "unsaved changes"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#offline-draft-indicator",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/offline-draft-indicator"
     },
@@ -6332,6 +9464,16 @@
         "Keep the close button in a persistent header and scroll the body independently. Provide Escape and a clear button name. Restore focus to the control that opened the dialog."
       ],
       "tags": [],
+      "aliases": [
+        "关闭按钮",
+        "弹窗关闭",
+        "关闭图标",
+        "右上角叉",
+        "close button",
+        "x button",
+        "close icon",
+        "escape to close"
+      ],
       "sourceUrl": "https://daemonx666.github.io/interface-fieldbook/prompts.html#anchored-dismiss-control",
       "demoUrl": "https://daemonx666.github.io/interface-fieldbook/#entry/anchored-dismiss-control"
     }

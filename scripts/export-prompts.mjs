@@ -3,6 +3,7 @@ import { groups } from '../docs/categories.js';
 import { visualEntries } from '../docs/visual-catalog.js';
 import { motionEntries } from '../docs/motion-catalog.js';
 import { fieldNotes } from '../docs/field-notes.js';
+import { aliases } from '../docs/aliases.js';
 
 const entries = [...visualEntries, ...motionEntries, ...fieldNotes];
 const categories = groups.flatMap(group => group.items);
@@ -16,14 +17,18 @@ function escapeHtml(value) {
 }
 
 function renderEntry({ id, name, summary, recipe }) {
+  const chinese = aliases[id].filter(alias => /[\u3400-\u9fff]/.test(alias));
+  const english = aliases[id].filter(alias => !chinese.includes(alias));
   return [
     '      <article id="' + escapeHtml(id) + '">',
     '        <h3>' + escapeHtml(name[0]) + ' · <span lang="en">' + escapeHtml(name[1]) + '</span></h3>',
     '        <p>' + escapeHtml(summary[0]) + '</p>',
     '        <p>' + escapeHtml(recipe[0]) + '</p>',
+    '        <p class="aliases">常见说法：' + escapeHtml(chinese.join('、')) + '</p>',
     '        <div class="english" lang="en">',
     '          <p>' + escapeHtml(summary[1]) + '</p>',
     '          <p>' + escapeHtml(recipe[1]) + '</p>',
+    '          <p class="aliases">Also searched as: ' + escapeHtml(english.join(', ')) + '</p>',
     '        </div>',
     '        <a class="specimen-link" href="./#entry/' + encodeURIComponent(id) + '">查看演示 · <span lang="en">View specimen</span></a>',
     '      </article>',
@@ -34,8 +39,11 @@ const byCategory = new Map(categories.map(([key]) => [key, []]));
 for (const entry of entries) {
   const section = byCategory.get(entry.category);
   if (!section) throw new Error('Unknown category for ' + entry.id + ': ' + entry.category);
+  if (!aliases[entry.id]?.length) throw new Error('Add everyday names for ' + entry.id + ' in docs/aliases.js.');
   section.push(entry);
 }
+const strays = Object.keys(aliases).filter(id => !entries.some(entry => entry.id === id));
+if (strays.length) throw new Error('docs/aliases.js lists unknown entries: ' + strays.join(', '));
 
 const links = categories.map(([key, zh, en]) =>
   '      <li><a href="#category-' + key + '">' + escapeHtml(zh) + ' · <span lang="en">' + escapeHtml(en) + '</span></a></li>',
@@ -71,7 +79,7 @@ const html = [
   '    .prompt-index h3 { margin: 0 0 .45em; }',
   '    .prompt-index .english { color: var(--muted); }',
   '    .prompt-index a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }',
-  '    .prompt-index .specimen-link { font-size: .85em; }',
+  '    .prompt-index .aliases, .prompt-index .specimen-link { font-size: .85em; }',
   '    @media (max-width: 520px) { .prompt-index nav ul { columns: 1; } }',
   '  </style>',
   '</head>',
@@ -99,7 +107,7 @@ const catalog = {
   license: 'MIT',
   categories: categories.map(([id, zh, en]) => ({ id, name: [zh, en] })),
   entries: entries.map(({ id, category, name, summary, recipe, tags = [] }) => ({
-    id, category, name, summary, recipe, tags,
+    id, category, name, summary, recipe, tags, aliases: aliases[id],
     sourceUrl: pageUrl + '#' + encodeURIComponent(id),
     demoUrl: new URL('./#entry/' + encodeURIComponent(id), pageUrl).href,
   })),

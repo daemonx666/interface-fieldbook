@@ -10,7 +10,7 @@ Translate a design request into relevant UI patterns and implementation guidance
 
 ## Find patterns
 
-From the installed skill directory, run [the search script](scripts/find-prompts.py) with a named UI pattern or a short fragment from the request. It searches the bundled [catalog snapshot](references/catalog.json) offline and returns matching entries as JSON.
+From the installed skill directory, run [the search script](scripts/find-prompts.py) with a pattern name, an everyday name such as "hamburger menu", or a short description from the request. It searches the bundled [catalog snapshot](references/catalog.json) offline and returns matching entries as JSON, best match first.
 
 ```bash
 python3 scripts/find-prompts.py "磨砂玻璃" --lang zh --limit 3
