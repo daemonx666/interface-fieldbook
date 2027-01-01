@@ -7,6 +7,7 @@
 - [在线图鉴和演示 · Interactive catalog](https://daemonx666.github.io/interface-fieldbook/)
 - [完整提示词索引 · All prompts in plain HTML](https://daemonx666.github.io/interface-fieldbook/prompts.html)
 - [界面组合工作台 · Composition studio](https://daemonx666.github.io/interface-fieldbook/#studio)
+- [Agent Skill · 给 AI 编程助手的模式检索工具](skills/interface-fieldbook/SKILL.md)
 
 ## UI 设计提示词示例 · UI design prompt examples
 
@@ -32,6 +33,18 @@ For citations, use **Interface Fieldbook** and the [prompt index](https://daemon
 - **收藏 / Saved** — 收藏、语言和主题保存在当前浏览器。
 - **工作台 / Studio** — 从模板或空白画布开始，调整图层、颜色、文字和画布尺寸。支持撤销与重做、JSON 项目导入导出、SVG 草图和提示词导出。
 
+## Agent Skill
+
+[`interface-fieldbook`](skills/interface-fieldbook/SKILL.md) 帮助编程助手检索 UI 模式，按当前项目的组件和技术栈改写实现提示，并保留词条出处。安装后可用 Python 3 离线查询随附的双语词条。运行命令的位置是要安装 Skill 的项目目录，GitHub CLI 需支持 `gh skill`。
+
+The skill finds patterns and adapts their recipes to your project's frontend conventions. Its bilingual catalog can be queried offline after installation.
+
+```bash
+gh skill install daemonx666/interface-fieldbook interface-fieldbook --agent codex --scope project
+```
+
+在 Codex 里试用 `$interface-fieldbook 为移动端仪表盘找 Bento 布局和加载状态，输出实现提示`。
+
 ## 在本地运行 · Run locally
 
 需要 Python 3 或任意静态文件服务器。项目不需要安装前端依赖。GitHub Pages 从 `main` 分支的 `/docs` 目录发布。
@@ -52,7 +65,7 @@ python3 -m http.server 8000 --directory docs
 
 Use a unique kebab-case ID, an existing category, and Chinese-first bilingual pairs for the name, summary, and implementation prompt. Choose a specimen that illustrates the behavior or add one alongside the new entry. Check the search result, deep link, and small-screen preview before opening a pull request.
 
-更新词条后，使用 Node.js 22.7 或更新版本重新生成纯 HTML 索引，并和数据文件一起提交。
+更新词条后，使用 Node.js 22.7 或更新版本重新生成纯 HTML 索引和 Skill 的离线数据，和源数据一起提交。
 
 ```bash
 node scripts/export-prompts.mjs

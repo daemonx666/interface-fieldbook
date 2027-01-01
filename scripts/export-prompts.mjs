@@ -6,7 +6,6 @@ import { fieldNotes } from '../docs/field-notes.js';
 
 const entries = [...visualEntries, ...motionEntries, ...fieldNotes];
 const categories = groups.flatMap(group => group.items);
-const output = new URL('../docs/prompts.html', import.meta.url);
 const pageUrl = 'https://daemonx666.github.io/interface-fieldbook/prompts.html';
 const licenseUrl = 'https://github.com/daemonx666/interface-fieldbook/blob/main/LICENSE';
 
@@ -95,16 +94,37 @@ const html = [
   '',
 ].join('\n');
 
-if (process.argv.includes('--check')) {
-  const existing = await readFile(output, 'utf8').catch(error => {
+const catalog = {
+  version: 1,
+  license: 'MIT',
+  categories: categories.map(([id, zh, en]) => ({ id, name: [zh, en] })),
+  entries: entries.map(({ id, category, name, summary, recipe, tags = [] }) => ({
+    id, category, name, summary, recipe, tags,
+    sourceUrl: pageUrl + '#' + encodeURIComponent(id),
+    demoUrl: new URL('./#entry/' + encodeURIComponent(id), pageUrl).href,
+  })),
+};
+
+const outputs = [
+  ['../docs/prompts.html', html],
+  ['../skills/interface-fieldbook/references/catalog.json', JSON.stringify(catalog, null, 2) + '\n'],
+];
+const check = process.argv.includes('--check');
+for (const [path, content] of outputs) {
+  const file = new URL(path, import.meta.url);
+  const existing = await readFile(file, 'utf8').catch(error => {
     if (error.code === 'ENOENT') return '';
     throw error;
   });
-  if (existing !== html) {
-    console.error('Prompt index is out of date. Run node scripts/export-prompts.mjs.');
+  if (existing === content) continue;
+
+  if (check) {
+    console.error(path + ' is out of date. Run node scripts/export-prompts.mjs.');
     process.exitCode = 1;
+  } else {
+    await writeFile(file, content);
   }
-} else {
-  await writeFile(output, html);
-  console.log('Exported ' + entries.length + ' prompts across ' + categories.length + ' categories.');
+}
+if (!check) {
+  console.log('Exported the public index and skill catalog (' + entries.length + ' prompts, ' + categories.length + ' categories).');
 }
