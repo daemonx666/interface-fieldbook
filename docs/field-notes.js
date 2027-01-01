@@ -13,13 +13,13 @@ export const fieldNotes = [
     recipe: ['将焦点绑定到数据 ID。移动到尚未挂载的条目时，先滚动并渲染，再聚焦目标。显示总条目数，删除当前项后转移到相邻项。验证搜索导致列表变短的情况。', 'Track focus by data ID. Scroll and mount an offscreen target before moving focus. Expose item counts and move focus to a neighbor after deletion. Test when search shrinks the list.'],
   },
   {
-    id: 'inset-reference-line', category: 'data', demo: 'chart', tone: 'mint',
+    id: 'inset-reference-line', category: 'data', demo: 'target', tone: 'mint',
     name: ['数据基准线', 'Reference line'],
     summary: ['在图表中明确区分目标、历史基准和实际值。', 'Distinguish a target or historical baseline from measured values.'],
     recipe: ['用虚线标出目标或基准，把单位和阈值放在线边；横轴范围变化时保留标注。用不同形状表达超标和达标，备选表格显示实际值与目标差。', 'Draw the reference as a dashed line with a label and units. Keep the label anchored as the axis changes. Encode above-target values with a second cue and include the difference in a table.'],
   },
   {
-    id: 'annotated-uncertainty', category: 'data', demo: 'wave', tone: 'sky',
+    id: 'annotated-uncertainty', category: 'data', demo: 'forecast', tone: 'sky',
     name: ['数据不确定性区间', 'Uncertainty interval'],
     summary: ['用区间表达预测的不确定性，保留中心估计供读者定位。', 'Show uncertainty around a forecast while retaining a clear central estimate.'],
     recipe: ['在预测线两侧绘制半透明区间，并标明区间口径。实测与预测之间使用标注和不同线型；缩小到手机尺寸时保留预测起点与区间的文本说明。', 'Draw a translucent band around the projected line, and name the interval definition. Mark the start of forecasting and use a distinct stroke. Retain a text alternative on small screens.'],

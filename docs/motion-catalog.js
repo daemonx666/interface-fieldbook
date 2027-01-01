@@ -631,7 +631,7 @@ export const motionEntries = [
       "用 3 个大径向渐变叠层，每层在 18 秒内平移少量距离；文字区域增加稳定遮罩，减少动态时显示静态合成。",
       "Layer three large radial gradients with small 18-second translations; add a stable overlay behind text and use a static composite for reduced motion."
     ],
-    "demo": "gradient",
+    "demo": "drift",
     "tone": "iris"
   },
   {
@@ -793,7 +793,7 @@ export const motionEntries = [
       "用两层预先定义的渐变交叉淡入淡出，避免动画注册大量色值；固定内容承载层，测试整个周期的文字对比度。",
       "Crossfade two predefined gradient layers instead of animating many color stops; keep content surfaces stable and check text contrast throughout the cycle."
     ],
-    "demo": "gradient",
+    "demo": "prism",
     "tone": "petal"
   },
   {
@@ -829,7 +829,7 @@ export const motionEntries = [
       "用 3 个大面板改变不超过 6 像素的位移与阴影，错开周期；保持边缘数量有限，阅读区域不随背景移动。",
       "Offset three large panels by no more than 6 px while subtly changing shadows at staggered periods; limit edges and keep the reading region still."
     ],
-    "demo": "card",
+    "demo": "papers",
     "tone": "sand"
   },
   {
@@ -956,7 +956,7 @@ export const motionEntries = [
       "对列表卡片与详情封面配置稳定共享标识，过渡位置、圆角与尺寸；不要复制可交互控件，完成后焦点进入详情标题。",
       "Give the list card and detail cover a stable shared identifier; transition bounds and radius without duplicating interactive controls, then focus the detail heading."
     ],
-    "demo": "card",
+    "demo": "shared",
     "tone": "iris"
   },
   {
@@ -1118,7 +1118,7 @@ export const motionEntries = [
       "新面板从下方进入，上一层缩至 0.98 并降低亮度；仅活动层接受交互，返回后恢复准确焦点和滚动位置。",
       "Bring the new panel up while the previous layer scales to .98 and dims; make only the active layer interactive and restore focus and scroll when returning."
     ],
-    "demo": "card",
+    "demo": "stack",
     "tone": "night"
   },
   {
@@ -1172,7 +1172,7 @@ export const motionEntries = [
       "以稳定键计算筛选前后的项目位置，用 FLIP 平移存留项，新项淡入；报告结果数量，快速连续筛选时取消旧动画。",
       "Use stable keys and FLIP to move retained items while new items fade in; announce the result count and cancel stale animations during rapid filtering."
     ],
-    "demo": "card",
+    "demo": "filter",
     "tone": "iris"
   },
   {
@@ -1208,7 +1208,7 @@ export const motionEntries = [
       "用根级视图过渡交叉淡入主题快照，时长控制在 200 毫秒；原生表单配色同步切换，系统偏好与手动选择保持一致。",
       "Crossfade root theme snapshots within 200 ms using a view transition; update native form color scheme and respect both system preference and explicit choice."
     ],
-    "demo": "gradient",
+    "demo": "theme",
     "tone": "night"
   },
   {
@@ -1570,7 +1570,7 @@ export const motionEntries = [
       "把局部坐标映射到最多正负 5 度的 rotateX 与 rotateY，离开时回到零；触屏和键盘显示稳定卡片，点击区不随视觉变形缩小。",
       "Map local coordinates to at most ±5 degrees of rotateX and rotateY and reset on exit; keep a stable touch and keyboard view without shrinking the hit area."
     ],
-    "demo": "card",
+    "demo": "tilt",
     "tone": "sky"
   },
   {
@@ -1895,7 +1895,7 @@ export const motionEntries = [
       "顶层卡片滑出后再重新排列底层尺度，最多呈现 3 层；提供撤回与前后导航，切换时更新当前位置且保留稳定焦点。",
       "Slide the top card away before resetting underlying scales, showing at most three layers; provide undo and navigation, update position, and preserve stable focus."
     ],
-    "demo": "card",
+    "demo": "deck",
     "tone": "petal"
   },
   {
@@ -1931,7 +1931,7 @@ export const motionEntries = [
       "测量布局变化前后矩形，用 FLIP 仅动画 transform；图片尺寸预先声明，阅读与键盘顺序依照 DOM，快速调整宽度时取消旧动画。",
       "Measure before and after layout rectangles and animate transforms with FLIP; declare image dimensions, preserve DOM reading order, and cancel stale animations during rapid resizing."
     ],
-    "demo": "card",
+    "demo": "columns",
     "tone": "mint"
   },
   {
@@ -1967,7 +1967,7 @@ export const motionEntries = [
       "为选中缩略图与主预览设置共享视觉标识，动画只作用于图片；先加载大图，切换后保持缩略图按钮焦点，文本说明同步更新。",
       "Give the selected thumbnail and preview a shared visual identifier and animate only the image; load the large image first, retain thumbnail focus, and update the caption."
     ],
-    "demo": "card",
+    "demo": "thumbs",
     "tone": "amber"
   },
   {
@@ -2039,7 +2039,7 @@ export const motionEntries = [
       "从缩略图矩形过渡到居中大图，底层加遮罩并设为 inert；支持 Escape、关闭按钮和焦点恢复，放大后提供键盘平移而非只用手势。",
       "Transition from thumbnail bounds to a centered large image and make the dimmed background inert; support Escape, close, restored focus, and keyboard panning when zoomed."
     ],
-    "demo": "card",
+    "demo": "lightbox",
     "tone": "night"
   },
   {
@@ -2075,7 +2075,7 @@ export const motionEntries = [
       "通过独立详情层放大选中项目，其他项目只降低透明度；避免改变 DOM 顺序，关闭后恢复原网格位置和触发器焦点。",
       "Enlarge the selected item in a separate detail layer and only dim neighbors; preserve DOM order and restore the original grid position and trigger focus on close."
     ],
-    "demo": "card",
+    "demo": "focus",
     "tone": "petal"
   },
   {
@@ -2129,7 +2129,7 @@ export const motionEntries = [
       "按索引设置小角度旋转和横向间距，聚焦某项时将其抬起 8 像素；触屏提供显式展开按钮，展开后保证每个触达区不重叠。",
       "Set a small indexed rotation and horizontal gap, lifting the focused item by 8 px; provide an explicit expand button on touch and keep hit areas from overlapping when open."
     ],
-    "demo": "card",
+    "demo": "fan",
     "tone": "amber"
   },
   {
@@ -2238,7 +2238,7 @@ export const motionEntries = [
       "进入可接收列时只高亮合法落点，放下后动画到最终位置；提供选择目标列的键盘菜单，持久化失败时还原卡片并说明原因。",
       "Highlight only valid targets as a card enters a lane and animate to the final slot after drop; provide a keyboard destination menu and restore the card with feedback if saving fails."
     ],
-    "demo": "card",
+    "demo": "lanes",
     "tone": "amber"
   },
   {
@@ -2509,7 +2509,7 @@ export const motionEntries = [
       "每张卡片设置独立 sticky 顶距，上一项只缩至 0.97；避免卡片高于可用视窗，窄屏和减少动态时改用自然文档流。",
       "Give cards separate sticky offsets and scale previous cards no smaller than .97; avoid cards taller than the available viewport and use normal flow on narrow screens or reduced motion."
     ],
-    "demo": "card",
+    "demo": "sticky",
     "tone": "sand"
   },
   {
@@ -2707,7 +2707,7 @@ export const motionEntries = [
       "在首屏前半段把封面 scale 从 1.04 映射到 1，同时收拢圆角；正文布局始终稳定，避免固定全屏导致滚动受阻，减少动态时用最终形态。",
       "Map scale from 1.04 to 1 and settle corner radii during the first half-screen; keep article layout stable, avoid obstructive full-screen pinning, and use the final state for reduced motion."
     ],
-    "demo": "card",
+    "demo": "hero",
     "tone": "night"
   },
   {
