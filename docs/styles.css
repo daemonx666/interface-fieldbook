@@ -102,7 +102,7 @@ html[lang="zh-CN"] .hero-copy h1 { letter-spacing: -.07em; }
 .bookmark[aria-pressed="true"] svg { fill: var(--accent); }
 .entry-card .demo { border-bottom: 1px solid #29233e19; }
 .gallery[data-view="list"] { grid-template-columns: 1fr; gap: 9px; }
-.gallery[data-view="list"] .entry-card { display: grid; grid-template-columns: minmax(105px, 23%) minmax(0,1fr); align-items: center; }
+.gallery[data-view="list"] .entry-card { display: grid; grid-template-columns: minmax(142px, 23%) minmax(0,1fr); align-items: center; }
 .gallery[data-view="list"] .demo { border: 0; min-height: 82px; max-height: 115px; }
 .gallery[data-view="list"] .card-heading h3 { font-size: 17px; }
 .load-more, .secondary { display: block; margin: 22px auto 0; min-height: 40px; padding: 7px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; font-size: 13px; }
