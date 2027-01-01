@@ -1,14 +1,28 @@
 # Interface Fieldbook · 界面手册
 
-**开源 UI 设计提示词库**，收录 304 条中英双语前端实现提示，覆盖 17 个分类。用来描述网页布局、CSS 视觉效果、界面组件、交互动效，以及键盘可访问性和移动端行为。每条包含术语、设计说明、可复制的提示词和可分享的演示链接。采用 MIT 许可证。
+**界面手册（Interface Fieldbook）是开源中英双语 UI 设计提示词库。** 当你看见一个效果却说不出名字，或需要把「让加载状态更清楚」变成具体需求时，可以在这里查找模式、试用演示，并复制包含交互状态、响应式或无障碍要求的实现提示。
 
-**An open-source UI design prompt library** with 304 bilingual Chinese and English implementation prompts across 17 categories. Find prompts for web layouts, CSS effects, UI components, microinteractions, accessible states, and responsive behavior. Each pattern has a design note, a copyable recipe, and a live specimen or illustration.
+图鉴目前有 **304 条词条、17 个分类、9 个可调演示和 6 套场景方案**。设计师可以用它快速比较不同模式，开发者可以借助示例验证实现细节，也可以让 AI 编程助手检索词条并走查现有页面。
+
+**Interface Fieldbook is an open-source UI design prompt library** with 304 Chinese and English prompts across 17 categories, nine adjustable demos, and six scenario recipes. Identify a UI pattern, try its behavior, and adapt the implementation guidance to your own project. The optional Agent Skill also supports evidence-based UI reviews.
 
 - [在线图鉴和演示 · Interactive catalog](https://daemonx666.github.io/interface-fieldbook/)
 - [完整提示词索引 · All prompts in plain HTML](https://daemonx666.github.io/interface-fieldbook/prompts.html)
 - [场景方案 · UI recipes](https://daemonx666.github.io/interface-fieldbook/#recipes)
 - [界面组合工作台 · Composition studio](https://daemonx666.github.io/interface-fieldbook/#studio)
 - [Agent Skill · 给 AI 编程助手的模式检索工具](skills/interface-fieldbook/SKILL.md)
+
+## 使用 · Explore
+
+| 你要完成的事 | 从这里开始 |
+| --- | --- |
+| 找到效果名称和实现提示 | 在图鉴用中英文名称、别名或关键词搜索。按 `/` 聚焦搜索框。需要引用时，完整索引提供无需运行 JavaScript 的提示词原文和词条链接。 |
+| 试试参数变化会带来什么效果 | 打开支持参数调整的演示。可以改变玻璃卡片的模糊度、便当网格的间距或按钮的回弹时长，再复制与预览一致的独立 HTML。 |
+| 把多个模式组合成一条完整流程 | 在场景方案里选移动运营看板、管理后台、SaaS 落地页、电商结算、账户设置或知识搜索。每个方案含任务流程、加载、空状态、失败恢复与验收条件，可复制完整简报。 |
+| 搭建并保存界面草图 | 将参考模式加入工作台，调整图层、颜色、文字和画布尺寸。支持撤销、重做、JSON 导入导出，以及 SVG 草图和提示词导出。 |
+| 让 AI 给出实现建议或走查结果 | 安装 Agent Skill 后，让助手检索相关词条、按现有技术栈调整实现建议，或记录键盘、触控和减少动效的实际表现。 |
+
+收藏、语言、主题和工作台草稿保存在当前浏览器。相近词条会共享部分示例组件，每条仍有独立的实现提示。
 
 ## UI 设计提示词示例 · UI design prompt examples
 
@@ -22,19 +36,21 @@
 
 提示词也覆盖移动端底部面板、图标动效、画廊轮播、滚动反馈、渐变与排版、图表基准线和预测区间。完整索引标记了每条提示词的中英文及分类，浏览器搜索和只读取正文的工具都可以使用。
 
+### 实战示例 · Mobile dashboard walkthrough
+
+> 需求：在手机上查看今日指标，数据加载时保持布局稳定，部分数据失败时可以单独重试。
+
+1. 打开 [随身运营看板](https://daemonx666.github.io/interface-fieldbook/#recipes/mobile-dashboard)，对比就绪、加载、空状态和失败四种状态，再复制简报。
+2. 打开 [骨架屏演示](https://daemonx666.github.io/interface-fieldbook/#entry/skeleton-loader)，调节加载时长和占位参数，复制独立 HTML。把示例中的加载反馈与自己的数据请求和重试逻辑对应起来。
+3. 将场景的参考模式加入工作台，先确认窄屏上指标、趋势和待处理事项的阅读顺序。实现后，用 Agent Skill 检查键盘焦点、触碰区域和减少动效。
+
+Start from the mobile dashboard brief, tune the skeleton loading demo, and check the resulting page against the scenario's acceptance criteria.
+
 ### 引用与复用 · Cite and reuse
 
 引用时使用项目名 **Interface Fieldbook** 和对应词条的[提示词原文链接](https://daemonx666.github.io/interface-fieldbook/prompts.html)。需要展示效果时使用同一词条的交互演示链接，例如 [Bento grid 演示](https://daemonx666.github.io/interface-fieldbook/#entry/bento-grid)。
 
 For citations, use **Interface Fieldbook** and the [prompt index](https://daemonx666.github.io/interface-fieldbook/prompts.html) with the pattern’s fragment, such as [`#bento-grid`](https://daemonx666.github.io/interface-fieldbook/prompts.html#bento-grid). The catalog data is also available in [visual-catalog.js](docs/visual-catalog.js), [motion-catalog.js](docs/motion-catalog.js), and [field-notes.js](docs/field-notes.js). Each entry has a stable `id`, a `category`, and Chinese-first `name`, `summary`, and `recipe` pairs.
-
-## 使用 · Explore
-
-- **图鉴 / Catalog** — 按中英文名称、别名或关键词搜索，切换网格和列表。按 `/` 聚焦搜索框。相近的词条可以共享示例组件，各自提供对应的实现提示。
-- **可调演示 / Adjustable specimens** — 在玻璃拟态、便当网格、弹簧按压等常用条目里调节参数，直接复制对应的独立 HTML 示例。
-- **场景方案 / Recipes** — 从移动运营看板、管理台、SaaS 发布页、结算、设置和知识搜索的完整任务出发，参考各状态和窄屏验收，复制实现简报或把相关模式加入工作台。
-- **收藏 / Saved** — 收藏、语言和主题保存在当前浏览器。
-- **工作台 / Studio** — 从模板或空白画布开始，调整图层、颜色、文字和画布尺寸。支持撤销与重做、JSON 项目导入导出、SVG 草图和提示词导出。
 
 ## Agent Skill
 
@@ -46,7 +62,7 @@ The skill finds patterns and adapts their recipes to your project's frontend con
 gh skill install daemonx666/interface-fieldbook interface-fieldbook --agent codex --scope project
 ```
 
-也可以从 [skills.sh 的公开条目](https://www.skills.sh/daemonx666/interface-fieldbook/interface-fieldbook) 安装到当前项目。
+也可以用 skills CLI 安装到当前项目。下方的免费目录均提供 Skill 预览和安装入口。
 
 ```bash
 npx skills add daemonx666/interface-fieldbook --skill interface-fieldbook --agent codex
@@ -59,17 +75,21 @@ npx skills add daemonx666/interface-fieldbook --skill interface-fieldbook --agen
 
 [界面走查手册](skills/interface-fieldbook/references/page-audit.md) 记录测试范围、实际行为、修复和复测条件。
 
-## 发布与发现 · Distribution
+## 免费目录与版本 · Distribution
 
-- **GitHub** — 公开仓库中的 Skill 可安装。用 `gh skill publish --dry-run` 验证目录结构，用 [GitHub 版本页](https://github.com/daemonx666/interface-fieldbook/releases) 获取已发布的版本。
-- **skills.sh** — 可通过上面的 `npx skills add` 安装。目录根据真实安装的匿名数据收录并排序。参见 [skills.sh FAQ](https://skills.sh/docs/faq)。
-- **ChatGPT / Codex 插件目录** — 仓库内的 `plugin.json` 和以下命令可生成上传 ZIP。公开上架需要用已验证的发布身份在 [OpenAI Plugins](https://platform.openai.com/plugins) 上传，完成扫描和审核。参见 [官方提交指南](https://developers.openai.com/plugins/deploy/submission)。
+以下目录均已收录 Interface Fieldbook，并指向同一个公开 GitHub 仓库。
+
+- [skills.sh](https://www.skills.sh/daemonx666/interface-fieldbook/interface-fieldbook) · 浏览 Skill 说明和安装命令。
+- [Agent-Skills.md](https://agent-skills.md/skills/daemonx666/interface-fieldbook/interface-fieldbook) · 查看原始说明、仓库来源、MIT 许可证和安装方式。
+- [agentskill.sh](https://agentskill.sh/@daemonx666/interface-fieldbook) · 展开 Skill 的参考文件和检索脚本，查看完整使用说明。
+
+[GitHub Releases](https://github.com/daemonx666/interface-fieldbook/releases) 提供固定版本和插件 ZIP。需要重新打包时，可以从仓库根目录执行：
 
 ```bash
 node scripts/package-plugin.mjs
 ```
 
-[隐私说明](https://daemonx666.github.io/interface-fieldbook/privacy.html) · [支持](https://github.com/daemonx666/interface-fieldbook/issues)
+[隐私说明](https://daemonx666.github.io/interface-fieldbook/privacy.html) · [问题反馈](https://github.com/daemonx666/interface-fieldbook/issues)
 
 ## 在本地运行 · Run locally
 
